@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MALLU ALL IN ONE — @malluallinone | ഔദ്യോഗിക രേഖകളും ചാനലുകളും</title>
+  <meta name="description" content="MALLU ALL IN ONE (@malluallinone) — YouTube, Facebook, Instagram ഔദ്യോഗിക ചാനലുകളും ഓരോ വീഡിയോയുടെയും ഒറിജിനൽ സർക്കാർ / കോടതി രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #121c30;
+      --card-hover: #182540;
+      --border: rgba(244, 198, 92, 0.22);
+      --gold: #f4c65c;
+      --gold-soft: rgba(244, 198, 92, 0.12);
+      --text: #f5f3ed;
+      --muted: #b6c0d4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Noto Sans Malayalam', 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #17243f 0%, var(--bg) 52%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 36px 18px 56px;
+    }
+
+    .hero { text-align: center; margin-bottom: 24px; }
+
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(28px, 6vw, 38px);
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 520px;
+      margin: 0 auto;
+    }
+
+    .channels {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 24px 0 28px;
+    }
+
+    .ch-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 15px 10px;
+      border-radius: 16px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 15px;
+      border: 1px solid rgba(255,255,255,0.12);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .ch-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,0.35); }
+    .ch-btn small { font-family: 'Inter', sans-serif; font-size: 11px; opacity: 0.9; font-weight: 500; }
+    .ch-yt { background: linear-gradient(145deg, #d8002b, #9c0020); }
+    .ch-fb { background: linear-gradient(145deg, #1877f2, #1055b2); }
+    .ch-ig { background: linear-gradient(145deg, #d62976, #962fbf, #fa7e1e); }
+
+    .policy-box {
+      background: rgba(244, 198, 92, 0.06);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--gold);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin-bottom: 28px;
+      font-size: 14px;
+    }
+
+    .policy-box h3 { color: var(--gold); font-size: 15px; margin-bottom: 8px; }
+    .policy-box ul { list-style: none; display: grid; gap: 5px; color: var(--text); }
+    .policy-box li::before { content: "• "; color: var(--gold); font-weight: 700; }
+
+    .section-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 8px 0 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .section-head h2 { font-size: 18px; color: var(--gold); font-weight: 700; }
+    .section-head span { font-family: 'Inter', sans-serif; font-size: 12px; color: var(--muted); }
+
+    details.video-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      margin-bottom: 16px;
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+
+    details.video-card[open] { border-color: var(--gold); }
+
+    details.video-card summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    details.video-card summary::-webkit-details-marker { display: none; }
+
+    .v-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+    .v-num {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 8px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .v-title { font-size: 17px; font-weight: 700; color: var(--text); }
+    .v-meta { font-size: 13px; color: var(--muted); margin-top: 4px; display: block; }
+
+    .arrow {
+      font-family: 'Inter', sans-serif;
+      color: var(--gold);
+      font-weight: 700;
+      font-size: 20px;
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    details[open] .arrow { transform: rotate(180deg); }
+
+    .source-list {
+      padding: 4px 20px 20px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .source-note { font-size: 13px; color: var(--muted); margin: 12px 0 14px; }
+    .source-list ul { list-style: none; display: grid; gap: 9px; }
+
+    .source-list a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 14px;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .source-list a:hover { background: var(--card-hover); border-color: var(--gold); }
+
+    .source-list .ext {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      color: var(--gold);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .corrections {
+      background: var(--card);
+      border: 1px dashed rgba(244, 198, 92, 0.35);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 26px;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .corrections h3 { color: var(--text); font-size: 15px; margin-bottom: 6px; }
+
+    .footer {
+      text-align: center;
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer strong { color: var(--gold); font-family: 'Inter', sans-serif; }
+
+    @media (max-width: 520px) {
+      .channels { grid-template-columns: 1fr; }
+      .ch-btn { flex-direction: row; justify-content: center; gap: 10px; padding: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">@malluallinone</div>
+      <h1>MALLU ALL IN ONE</h1>
+      <p class="subtitle">
+        ഞങ്ങളുടെ 3 ഔദ്യോഗിക ചാനലുകളും, ഓരോ വീഡിയോയിലും ഉപയോഗിച്ചിട്ടുള്ള ഒറിജിനൽ സർക്കാർ / കോടതി രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും.
+      </p>
+    </header>
+
+    <section class="channels" aria-label="Official Channels">
+      <a class="ch-btn ch-yt" href="https://www.youtube.com/@malluallinone?sub_confirmation=1" target="_blank" rel="noopener noreferrer">
+        <span>YouTube</span>
+        <small>Subscribe</small>
+      </a>
+      <a class="ch-btn ch-fb" href="https://www.facebook.com/malluallinone/" target="_blank" rel="noopener noreferrer">
+        <span>Facebook</span>
+        <small>Follow Page</small>
+      </a>
+      <a class="ch-btn ch-ig" href="https://www.instagram.com/malluallinone/" target="_blank" rel="noopener noreferrer">
+        <span>Instagram</span>
+        <small>Follow</small>
+      </a>
+    </section>
+
+    <section class="policy-box" aria-label="Channel Policy">
+      <h3>ചാനൽ നിലപാട്</h3>
+      <ul>
+        <li>ഒരു രാഷ്ട്രീയ പാർട്ടിയുടെയോ വ്യക്തിയുടെയോ പക്ഷം പിടിക്കുന്നില്ല.</li>
+        <li>പൊതുരേഖകളും ഔദ്യോഗിക തെളിവുകളും മാത്രം അടിസ്ഥാനമാക്കിയുള്ള വിവരങ്ങൾ.</li>
+        <li>ലഹരി, ചൂതാട്ടം, രാഷ്ട്രീയ പ്രമോഷനുകൾ, വ്യാജ ക്ലിക്ക്ബെയിറ്റ് എന്നിവയില്ല.</li>
+      </ul>
+    </section>
+
+    <div class="section-head">
+      <h2>വീഡിയോ തെളിവ് ലിങ്കുകൾ</h2>
+      <span>Direct Official Sources</span>
+    </div>
+
+    <!-- #01: പാർട്ടിയോ? രാജ്യമോ? -->
+    <details class="video-card" id="v01" open>
+      <summary>
+        <div>
+          <div class="v-head">
+            <span class="v-num">#01</span>
+            <span class="v-title">പാർട്ടിയോ? രാജ്യമോ? | രാജ്യം മാറേണ്ടതുണ്ടോ?</span>
+          </div>
+          <span class="v-meta">ഡിസംബർ 2026 • 20 ഔദ്യോഗിക രേഖകൾ (ഭരണഘടന, സുപ്രീം കോടതി, ADR, PRS, PIB)</span>
+        </div>
+        <span class="arrow">⌄</span>
+      </summary>
+      <div class="source-list">
+        <p class="source-note">എല്ലാ ലിങ്കുകളും അതാത് ഒറിജിനൽ സർക്കാർ / കോടതി / ഗവേഷണ വെബ്സൈറ്റുകളിലേക്ക് നേരിട്ടാണ് തുറക്കുന്നത്.</p>
+        <ul>
+          <li><a href="https://indiankanoon.org/doc/568164/" target="_blank" rel="noopener noreferrer"><span>Constitution of India — Article 84</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.constitutionofindia.net/articles/article-173-qualification-for-membership-of-the-state-legislature/" target="_blank" rel="noopener noreferrer"><span>Constitution of India — Article 173</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://indiankanoon.org/doc/1921648/" target="_blank" rel="noopener noreferrer"><span>Constituent Assembly Debates (18 May 1949)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://adrindia.org/sites/default/files/Lok_Sabha_Elections_2024_Criminal_and_Financial_background_details_of_Winning_Candidates_Finalver_English%20%281%29.pdf" target="_blank" rel="noopener noreferrer"><span>ADR — 18th Lok Sabha 2024 Winners Report (PDF)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://indiankanoon.org/doc/182027145/" target="_blank" rel="noopener noreferrer"><span>Law Commission of India — 244th Report (2014)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.pib.gov.in/newsite/erelcontent.aspx?relid=116934" target="_blank" rel="noopener noreferrer"><span>Law Commission — 255th Report (2015, PIB)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://indiankanoon.org/doc/183945465/" target="_blank" rel="noopener noreferrer"><span>Supreme Court — T.S.R. Subramanian v. UoI (2013)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.darpg.gov.in/static/uploads/2025/10/20a81c0a7ef93f99cbab4b734d0a317e.pdf" target="_blank" rel="noopener noreferrer"><span>2nd ARC 4th Report — Ethics in Governance (DARPG PDF)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://prsindia.org/files/parliament/vital_stats/Functioning-17th_Lok_Sabha.pdf" target="_blank" rel="noopener noreferrer"><span>PRS — Functioning of 17th Lok Sabha (PDF)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294777" target="_blank" rel="noopener noreferrer"><span>Mission Karmayogi — PIB (5 Aug 2026)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://api.sci.gov.in/supremecourt/2017/27935/27935_2017_1_1501_50573_Judgement_15-Feb-2024.pdf" target="_blank" rel="noopener noreferrer"><span>Supreme Court — Electoral Bonds Judgment (2024 INSC 113)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31" target="_blank" rel="noopener noreferrer"><span>16th Finance Commission Summary (PRS, 2026–31)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://spb.kerala.gov.in/sites/default/files/inline-files/Working%20Group%20Report%20on%20Decentralised%20Planning%20Process.pdf" target="_blank" rel="noopener noreferrer"><span>Kerala SPB — Decentralised Planning Report (PDF)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.transparency.org/en/cpi/2025" target="_blank" rel="noopener noreferrer"><span>Transparency International — CPI 2025</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://data.worldbank.org/indicator/SP.POP.TOTL" target="_blank" rel="noopener noreferrer"><span>World Bank — Population Data</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.loc.gov/static/offices/congressional-research-service-careers/documents/CRS_AnnualReportFY2025.pdf" target="_blank" rel="noopener noreferrer"><span>US Congressional Research Service FY2025 (PDF)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://post.parliament.uk/research-briefings/post-pn-0788/" target="_blank" rel="noopener noreferrer"><span>UK Parliament — POSTnote 788</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://isomer-user-content.by.gov.sg/340/65172a0c-5a59-4f44-8ed0-05ef2c5c9d0d/CSC_Annual_Report_2024_2025.pdf" target="_blank" rel="noopener noreferrer"><span>Singapore CSC Annual Report 2024–25 (PDF)</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://www.aboutswitzerland.eda.admin.ch/en/direct-democracy" target="_blank" rel="noopener noreferrer"><span>Swiss FDFA — Direct Democracy</span><span class="ext">Open ↗</span></a></li>
+          <li><a href="https://e-estonia.com/service/interoperability-services/x-road/" target="_blank" rel="noopener noreferrer"><span>e-Estonia — X-Road</span><span class="ext">Open ↗</span></a></li>
+        </ul>
+      </div>
+    </details>
+
+    <section class="corrections" aria-label="Corrections">
+      <h3>തിരുത്തലുകൾ (Corrections)</h3>
+      <p>ഏതെങ്കിലും വീഡിയോയിൽ വസ്തുതാപരമായ പിശക് ശ്രദ്ധയിൽപ്പെട്ടാൽ തെളിവുസഹിതം ഞങ്ങളെ അറിയിക്കുക — സ്ഥിരീകരിച്ചാലുടൻ ഇവിടെ സുതാര്യമായി തിരുത്തി പ്രസിദ്ധീകരിക്കും. നിലവിൽ തിരുത്തലുകളൊന്നും റിപ്പോർട്ട് ചെയ്തിട്ടില്ല.</p>
+    </section>
+
+    <footer class="footer">
+      <p>YouTube, Facebook &amp; Instagram: <strong>@malluallinone</strong></p>
+      <p style="margin-top: 6px; font-size: 12px;">ഈ പേജ് ഒരു PDF-ഉം സ്വയം ഹോസ്റ്റ് ചെയ്യുന്നില്ല; എല്ലാ ലിങ്കുകളും അതാത് ഒഫീഷ്യൽ സൈറ്റുകളിലേക്ക് നേരിട്ടാണ് പോകുന്നത്.</p>
+    </footer>
+  </main>
+</body>
+</html>
