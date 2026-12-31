@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MALLU ALL IN ONE — @malluallinone | ഔദ്യോഗിക രേഖകളും ചാനലുകളും</title>
-  <meta name="description" content="MALLU ALL IN ONE (@malluallinone) — YouTube, Facebook, Instagram ഔദ്യോഗിക ചാനലുകളും ഓരോ വീഡിയോയുടെയും ഒറിജിനൽ സർക്കാർ / കോടതി രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും." />
+  <meta name="description" content="MALLU ALL IN ONE (@malluallinone) — YouTube, Facebook, Instagram ഔദ്യോഗിക ചാനലുകളും ഓരോ വീഡിയോയുടെയും ഒറിജിനൽ സർക്കാർ / കോടതി / ശാസ്ത്ര രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -18,6 +18,9 @@
       --gold-soft: rgba(244, 198, 92, 0.12);
       --text: #f5f3ed;
       --muted: #b6c0d4;
+      --yt: #e11d48;
+      --info-bg: rgba(96, 165, 250, 0.08);
+      --info-border: rgba(96, 165, 250, 0.28);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -32,12 +35,12 @@
     }
 
     .wrap {
-      max-width: 720px;
+      max-width: 760px;
       margin: 0 auto;
-      padding: 36px 18px 56px;
+      padding: 34px 16px 56px;
     }
 
-    .hero { text-align: center; margin-bottom: 24px; }
+    .hero { text-align: center; margin-bottom: 22px; }
 
     .badge {
       display: inline-block;
@@ -50,29 +53,29 @@
       font-size: 13px;
       font-weight: 700;
       letter-spacing: 0.04em;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
 
     h1 {
       font-family: 'Inter', sans-serif;
-      font-size: clamp(28px, 6vw, 38px);
+      font-size: clamp(27px, 6vw, 38px);
       font-weight: 800;
       color: var(--text);
       margin-bottom: 8px;
     }
 
     .subtitle {
-      font-size: 15px;
+      font-size: 14.5px;
       color: var(--muted);
-      max-width: 520px;
+      max-width: 560px;
       margin: 0 auto;
     }
 
     .channels {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin: 24px 0 28px;
+      gap: 10px;
+      margin: 22px 0 24px;
     }
 
     .ch-btn {
@@ -80,9 +83,9 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 4px;
-      padding: 15px 10px;
-      border-radius: 16px;
+      gap: 3px;
+      padding: 14px 10px;
+      border-radius: 15px;
       text-decoration: none;
       color: #fff;
       font-weight: 700;
@@ -102,43 +105,68 @@
       border: 1px solid var(--border);
       border-left: 4px solid var(--gold);
       border-radius: 12px;
-      padding: 16px 18px;
-      margin-bottom: 28px;
-      font-size: 14px;
+      padding: 15px 17px;
+      margin-bottom: 24px;
+      font-size: 13.5px;
     }
 
-    .policy-box h3 { color: var(--gold); font-size: 15px; margin-bottom: 8px; }
-    .policy-box ul { list-style: none; display: grid; gap: 5px; color: var(--text); }
+    .policy-box h3 { color: var(--gold); font-size: 15px; margin-bottom: 7px; }
+    .policy-box ul { list-style: none; display: grid; gap: 4px; color: var(--text); }
     .policy-box li::before { content: "• "; color: var(--gold); font-weight: 700; }
+
+    .search-box {
+      margin: 0 0 18px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-box input {
+      flex: 1;
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .search-box input::placeholder { color: #8c99b4; }
+    .search-box input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px rgba(244, 198, 92, 0.14); }
 
     .section-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
-      margin: 8px 0 14px;
+      gap: 10px;
+      margin: 22px 0 14px;
       border-bottom: 1px solid var(--border);
-      padding-bottom: 10px;
+      padding-bottom: 9px;
+      flex-wrap: wrap;
     }
 
-    .section-head h2 { font-size: 18px; color: var(--gold); font-weight: 700; }
+    .section-head h2 { font-size: 17.5px; color: var(--gold); font-weight: 700; }
     .section-head span { font-family: 'Inter', sans-serif; font-size: 12px; color: var(--muted); }
 
     details.video-card {
       background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 16px;
-      margin-bottom: 16px;
+      border-radius: 15px;
+      margin-bottom: 13px;
       overflow: hidden;
       transition: border-color 0.2s ease;
     }
 
     details.video-card[open] { border-color: var(--gold); }
+    details.video-card.hidden { display: none; }
 
     details.video-card summary {
       list-style: none;
       cursor: pointer;
-      padding: 18px 20px;
+      padding: 16px 17px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -147,7 +175,12 @@
 
     details.video-card summary::-webkit-details-marker { display: none; }
 
-    .v-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .v-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
 
     .v-num {
       display: inline-block;
@@ -159,16 +192,23 @@
       font-family: 'Inter', sans-serif;
       font-size: 12px;
       font-weight: 800;
+      letter-spacing: 0.02em;
     }
 
-    .v-title { font-size: 17px; font-weight: 700; color: var(--text); }
-    .v-meta { font-size: 13px; color: var(--muted); margin-top: 4px; display: block; }
+    .v-num.upcoming {
+      background: rgba(96, 165, 250, 0.14);
+      border-color: rgba(96, 165, 250, 0.4);
+      color: #93c5fd;
+    }
+
+    .v-title { font-size: 15.5px; font-weight: 700; color: var(--text); line-height: 1.45; }
+    .v-meta { font-size: 12.5px; color: var(--muted); margin-top: 5px; display: block; }
 
     .arrow {
       font-family: 'Inter', sans-serif;
       color: var(--gold);
       font-weight: 700;
-      font-size: 20px;
+      font-size: 19px;
       transition: transform 0.2s ease;
       flex-shrink: 0;
     }
@@ -176,29 +216,62 @@
     details[open] .arrow { transform: rotate(180deg); }
 
     .source-list {
-      padding: 4px 20px 20px;
+      padding: 12px 17px 17px;
       border-top: 1px solid rgba(255,255,255,0.08);
     }
 
-    .source-note { font-size: 13px; color: var(--muted); margin: 12px 0 14px; }
-    .source-list ul { list-style: none; display: grid; gap: 9px; }
+    .watch-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+      align-items: center;
+    }
 
-    .source-list a {
+    .yt-watch-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 13px;
+      border-radius: 10px;
+      background: rgba(225, 29, 72, 0.18);
+      border: 1px solid rgba(225, 29, 72, 0.5);
+      color: #fda4af;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .yt-watch-btn:hover { background: rgba(225, 29, 72, 0.32); color: #fff; }
+
+    .sub-label {
+      font-size: 12.5px;
+      color: var(--gold);
+      font-weight: 700;
+      margin: 12px 0 8px;
+      letter-spacing: 0.01em;
+    }
+
+    .source-note { font-size: 12.5px; color: var(--muted); margin: 8px 0 10px; }
+
+    .source-list ul.link-ul { list-style: none; display: grid; gap: 8px; }
+
+    .source-list ul.link-ul a {
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 10px;
-      padding: 11px 14px;
+      padding: 10px 13px;
       border-radius: 10px;
       background: rgba(255,255,255,0.04);
-      border: 1px solid rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.09);
       color: var(--text);
       text-decoration: none;
-      font-size: 14px;
+      font-size: 13.5px;
       transition: background 0.16s ease, border-color 0.16s ease;
     }
 
-    .source-list a:hover { background: var(--card-hover); border-color: var(--gold); }
+    .source-list ul.link-ul a:hover { background: var(--card-hover); border-color: var(--gold); }
 
     .source-list .ext {
       font-family: 'Inter', sans-serif;
@@ -206,6 +279,40 @@
       color: var(--gold);
       font-weight: 600;
       white-space: nowrap;
+    }
+
+    .source-list ul.ref-ul {
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .source-list ul.ref-ul li {
+      padding: 9px 12px;
+      border-radius: 9px;
+      background: var(--info-bg);
+      border: 1px solid var(--info-border);
+      font-size: 13px;
+      color: #dbeafe;
+    }
+
+    .helpline-box {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(34, 197, 94, 0.08);
+      border: 1px solid rgba(34, 197, 94, 0.28);
+      font-size: 12.5px;
+      color: #bbf7d0;
+    }
+
+    .no-results {
+      display: none;
+      text-align: center;
+      color: var(--muted);
+      padding: 20px;
+      font-size: 14px;
     }
 
     .corrections {
@@ -222,18 +329,19 @@
 
     .footer {
       text-align: center;
-      margin-top: 34px;
+      margin-top: 32px;
       padding-top: 18px;
       border-top: 1px solid rgba(255,255,255,0.1);
       color: var(--muted);
-      font-size: 13px;
+      font-size: 12.5px;
     }
 
     .footer strong { color: var(--gold); font-family: 'Inter', sans-serif; }
 
     @media (max-width: 520px) {
       .channels { grid-template-columns: 1fr; }
-      .ch-btn { flex-direction: row; justify-content: center; gap: 10px; padding: 14px; }
+      .ch-btn { flex-direction: row; justify-content: center; gap: 10px; padding: 13px; }
+      .v-title { font-size: 14.5px; }
     }
   </style>
 </head>
@@ -243,7 +351,7 @@
       <div class="badge">@malluallinone</div>
       <h1>MALLU ALL IN ONE</h1>
       <p class="subtitle">
-        ഞങ്ങളുടെ 3 ഔദ്യോഗിക ചാനലുകളും, ഓരോ വീഡിയോയിലും ഉപയോഗിച്ചിട്ടുള്ള ഒറിജിനൽ സർക്കാർ / കോടതി രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും.
+        ഞങ്ങളുടെ 3 ഔദ്യോഗിക ചാനലുകളും, ഓരോ വീഡിയോയിലും ഉപയോഗിച്ചിട്ടുള്ള ഒറിജിനൽ സർക്കാർ / കോടതി / ശാസ്ത്ര രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും റഫറൻസുകളും.
       </p>
     </header>
 
@@ -268,29 +376,625 @@
         <li>ഒരു രാഷ്ട്രീയ പാർട്ടിയുടെയോ വ്യക്തിയുടെയോ പക്ഷം പിടിക്കുന്നില്ല.</li>
         <li>പൊതുരേഖകളും ഔദ്യോഗിക തെളിവുകളും മാത്രം അടിസ്ഥാനമാക്കിയുള്ള വിവരങ്ങൾ.</li>
         <li>ലഹരി, ചൂതാട്ടം, രാഷ്ട്രീയ പ്രമോഷനുകൾ, വ്യാജ ക്ലിക്ക്ബെയിറ്റ് എന്നിവയില്ല.</li>
+        <li>YouTube ഡിസ്ക്രിപ്ഷന്റെ ആദ്യ വരിയിലെ നമ്പർ (ഉദാ: <strong>#020</strong>) ഇവിടെ തിരഞ്ഞാൽ ആ വീഡിയോയുടെ രേഖകൾ ഉടൻ കാണാം.</li>
       </ul>
     </section>
 
-    <div class="section-head">
-      <h2>വീഡിയോ തെളിവ് ലിങ്കുകൾ</h2>
-      <span>Direct Official Sources</span>
+    <div class="search-box">
+      <input type="search" id="videoSearch" placeholder="നമ്പറോ വിഷയമോ തിരയുക (ഉദാ: #019, 017, കൈക്കൂലി, DNA, സ്വർണ്ണം)..." aria-label="Search videos and sources" />
     </div>
 
-    <!-- #01: പാർട്ടിയോ? രാജ്യമോ? -->
-    <details class="video-card" id="v01" open>
+    <div class="section-head">
+      <h2>വീഡിയോ തെളിവ് ലിങ്കുകൾ (#001 – #020)</h2>
+      <span>ഡിസംബർ 11 – ഡിസംബർ 30, 2026</span>
+    </div>
+
+    <div id="videoContainer">
+
+      <!-- #020 -->
+      <details class="video-card" id="v020" open data-search="#020 020 DNA ഇന്ത്യൻ ഉത്ഭവം ഒരൊറ്റ വേര് Rakhigarhi Cell Science">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#020</span>
+              <span class="v-title">ഒരൊറ്റ വേര് — സയൻസിലൂടെ നമ്മുടെ ചരിത്രം | DNA &amp; ഇന്ത്യൻ ഉത്ഭവം</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 30, 2026 • 08:30 • 5 നേരിട്ടുള്ള ശാസ്ത്രീയ ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=db981GyhKtg" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">നേരിട്ടുള്ള ഔദ്യോഗിക പഠനങ്ങൾ</p>
+          <ul class="link-ul">
+            <li><a href="https://pubmed.ncbi.nlm.nih.gov/40578318/" target="_blank" rel="noopener noreferrer"><span>Kerdoncuff et al., Cell (2025) — 50,000 Years of India (PubMed)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.eurekalert.org/news-releases/1088214" target="_blank" rel="noopener noreferrer"><span>EurekAlert Summary — 2,762 Indian Genomes Study (2025)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/2019_Cell_ShindeNarasimhan_Rakhigarhi_0.pdf" target="_blank" rel="noopener noreferrer"><span>Shinde et al., Cell (2019) — Rakhigarhi Harappan Genome (PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://reich.hms.harvard.edu/sites/reich.hms.harvard.edu/files/inline-files/eaat7487.full_.pdf" target="_blank" rel="noopener noreferrer"><span>Narasimhan et al., Science (2019) — South &amp; Central Asia (PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3769933/" target="_blank" rel="noopener noreferrer"><span>Moorjani et al., AJHG (2013) — Recent Population Mixture in India</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #019 -->
+      <details class="video-card" id="v019" data-search="#019 019 കാണാത്ത കൈക്കൂലി വിജിലൻസ് CAG NCRB K-SMART RTI 1064">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#019</span>
+              <span class="v-title">കാണാത്ത കൈക്കൂലിയുടെ കാണാകണക്കുകൾ | കേരളം: ഔദ്യോഗിക രേഖകളും നമ്മുടെ അവകാശങ്ങളും</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 29, 2026 • 09:57 • 12 നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=CQKxD0xGaOQ" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">നേരിട്ടുള്ള ഔദ്യോഗിക രേഖകളും പോർട്ടലുകളും</p>
+          <ul class="link-ul">
+            <li><a href="https://vigilance.kerala.gov.in/case-statistics" target="_blank" rel="noopener noreferrer"><span>കേരള വിജിലൻസ് കേസ് സ്റ്റാറ്റിസ്റ്റിക്സ് (2021–2026 YTD)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://vigilance.kerala.gov.in/file-complaint" target="_blank" rel="noopener noreferrer"><span>കേരള വിജിലൻസ് ഓൺലൈൻ പരാതി പോർട്ടൽ</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://vigilance.kerala.gov.in/faq" target="_blank" rel="noopener noreferrer"><span>കേരള വിജിലൻസ് FAQ &amp; കോൺടാക്ട്</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/3" target="_blank" rel="noopener noreferrer"><span>CAG SFAR 2024–25 (Report No. 1 of 2026 — Ch. III)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://cag.gov.in/ag1/kerala/en/audit-report/details/125387" target="_blank" rel="noopener noreferrer"><span>CAG State Revenues (Report No. 2 of 2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://cag.gov.in/ag2/kerala/en/audit-report/details/122004" target="_blank" rel="noopener noreferrer"><span>CAG Compliance Audit (Report No. 5 of 2025)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://cag.gov.in/en/audit-report?gt=49&amp;state%5B0%5D=77" target="_blank" rel="noopener noreferrer"><span>CAG SFAR 2017–18 (Report No. 1 of 2019 — Ch. III)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.ncrb.gov.in/uploads/files/9ACII2024Snapshots-StateandUTs.pdf" target="_blank" rel="noopener noreferrer"><span>NCRB Crime in India Snapshots (2024, PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.ncrb.gov.in/uploads/files/9ACII2023Snapshots-StateandUTs4.pdf" target="_blank" rel="noopener noreferrer"><span>NCRB Crime in India Snapshots (2023, PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://ksmart.lsgkerala.gov.in/ui/web-portal" target="_blank" rel="noopener noreferrer"><span>K-SMART പോർട്ടൽ (തദ്ദേശ ഓൺലൈൻ സേവനങ്ങൾ)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://rti.sic.kerala.gov.in/" target="_blank" rel="noopener noreferrer"><span>കേരള സംസ്ഥാന വിവരാവകാശ കമ്മീഷൻ</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://cee.kerala.gov.in/cee/contact.php?url=co" target="_blank" rel="noopener noreferrer"><span>സിറ്റിസൺ കോൾ സെന്റർ (24 മണിക്കൂർ)</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <div class="helpline-box">
+            <strong>ഹെൽപ്പ്‌ലൈനുകൾ:</strong> വിജിലൻസ് ടോൾ-ഫ്രീ: 1064 (10:15 AM – 5:15 PM) • WhatsApp: 9447789100 • സിറ്റിസൺ കോൾ സെന്റർ (24x7): 0471-155300 (BSNL)
+          </div>
+        </div>
+      </details>
+
+      <!-- #018 -->
+      <details class="video-card" id="v018" data-search="#018 018 ആഴക്കടൽ മരിയാന ട്രെഞ്ച് ജലം Dark Oxygen NOAA WHO UNICEF Seabed 2030">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#018</span>
+              <span class="v-title">ആഴക്കടലിന്റെ നിഗൂഢ രഹസ്യം! മരിയാന ട്രെഞ്ച്, ജലത്തിന്റെ ഉത്ഭവം &amp; കുടിവെള്ള സത്യം</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 28, 2026 • 19:23 • 13 നേരിട്ടുള്ള ശാസ്ത്രീയ ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=fvFLT0QL6JY" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ</p>
+          <ul class="link-ul">
+            <li><a href="https://skyandtelescope.org/astronomy-news/the-origin-of-earths-water/" target="_blank" rel="noopener noreferrer"><span>Origin of Earth's Water (Sky &amp; Telescope)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/earth/earth-observatory/ancient-crystals-suggest-earlier-ocean/" target="_blank" rel="noopener noreferrer"><span>Jack Hills Zircons (NASA Earth Observatory)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://seabed2030.org/2026/04/20/global-seabed-mapping-reaches-new-milestone-as-five-million-square-kilometres-added-in-a-year/" target="_blank" rel="noopener noreferrer"><span>Seabed 2030 Milestone (2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.usgs.gov/water-science-school/science/how-much-water-there-earth" target="_blank" rel="noopener noreferrer"><span>How Much Water is There on Earth (USGS)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://oceanexplorer.noaa.gov/ocean-fact/ocean-depth/" target="_blank" rel="noopener noreferrer"><span>Challenger Deep &amp; Ocean Depth (NOAA)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://oceanexplorer.noaa.gov/ocean-fact/what-is-the-deepest-living-fish/" target="_blank" rel="noopener noreferrer"><span>Deepest Living Fish (NOAA, 2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1721853/full" target="_blank" rel="noopener noreferrer"><span>Dark Oxygen Review (Frontiers in Marine Science, 2025)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://schmidtocean.org/first-colossal-squid-footage/" target="_blank" rel="noopener noreferrer"><span>First Colossal Squid Footage (Schmidt Ocean, 2025)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://schmidtocean.org/57-new-marine-species-submarine-canyons/" target="_blank" rel="noopener noreferrer"><span>57 New Marine Species (Schmidt Ocean, 2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://oceanservice.noaa.gov/facts/nemo.html" target="_blank" rel="noopener noreferrer"><span>Point Nemo (NOAA)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.pmel.noaa.gov/acoustics/sounds/upsweep.html" target="_blank" rel="noopener noreferrer"><span>Upsweep Acoustic Sound (NOAA)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://oceanservice.noaa.gov/facts/bermudatri.html" target="_blank" rel="noopener noreferrer"><span>Bermuda Triangle Facts (NOAA)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.who.int/news/item/26-08-2025-1-in-4-people-globally-still-lack-access-to-safe-drinking-water---who--unicef" target="_blank" rel="noopener noreferrer"><span>WHO / UNICEF Safe Drinking Water Report (2025)</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #017 -->
+      <details class="video-card" id="v017" data-search="#017 017 പ്രപഞ്ചം ഭൂമി NASA ISRO Voyager JWST MoM-z14 Gaia Earth to Universe">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#017</span>
+              <span class="v-title">കേരളത്തിൽ നിന്ന് പ്രപഞ്ചത്തിന്റെ അതിരുകളിലേക്ക് | Earth to Universe</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 27, 2026 • 24:54 • 34 നേരിട്ടുള്ള NASA / ESA / ISRO / USGS ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=7etU-Mw2Mao" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">ഭൂമി &amp; അന്തരീക്ഷം</p>
+          <ul class="link-ul">
+            <li><a href="https://pubs.usgs.gov/gip/geotime/age.html" target="_blank" rel="noopener noreferrer"><span>USGS — Age of the Earth</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/earth/facts/" target="_blank" rel="noopener noreferrer"><span>NASA — Earth Facts</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html" target="_blank" rel="noopener noreferrer"><span>NASA Planetary Fact Sheet (Earth)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://oceanservice.noaa.gov/facts/oceandepth.html" target="_blank" rel="noopener noreferrer"><span>NOAA — Ocean Depth</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://pubs.usgs.gov/gip/dynamic/inside.html" target="_blank" rel="noopener noreferrer"><span>USGS — Inside the Earth</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.noaa.gov/jetstream/atmosphere/layers-of-atmosphere" target="_blank" rel="noopener noreferrer"><span>NOAA — Atmosphere Layers</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/science-research/earth-science/earths-magnetosphere-protecting-our-planet-from-harmful-space-energy/" target="_blank" rel="noopener noreferrer"><span>NASA — Earth's Magnetosphere</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/solar-system/meteors-meteorites/" target="_blank" rel="noopener noreferrer"><span>NASA — Meteors &amp; Meteorites</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <p class="sub-label">പ്രകാശവേഗത, സൗരയൂഥം &amp; വോയേജർ 1</p>
+          <ul class="link-ul">
+            <li><a href="https://physics.nist.gov/cgi-bin/cuu/Value?c" target="_blank" rel="noopener noreferrer"><span>NIST — Speed of Light</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/exoplanets/what-is-a-light-year/" target="_blank" rel="noopener noreferrer"><span>NASA — What is a Light-Year</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html" target="_blank" rel="noopener noreferrer"><span>NASA — Moon Fact Sheet</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.isro.gov.in/Chandrayaan3.html" target="_blank" rel="noopener noreferrer"><span>ISRO — Chandrayaan-3</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://nssdc.gsfc.nasa.gov/planetary/factsheet/" target="_blank" rel="noopener noreferrer"><span>NASA — Planetary Fact Sheets</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/saturn/moons/" target="_blank" rel="noopener noreferrer"><span>NASA — Saturn Moons</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/uranus/moons/" target="_blank" rel="noopener noreferrer"><span>NASA — Uranus Moons</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/neptune/moons/" target="_blank" rel="noopener noreferrer"><span>NASA — Neptune Moons</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.iau.org/IAU/Iau/News/PR2006/iau-2006-general-assembly-resolution-votes.aspx" target="_blank" rel="noopener noreferrer"><span>IAU 2006 Pluto Resolution</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/mission/voyager/voyager-1/" target="_blank" rel="noopener noreferrer"><span>NASA — Voyager 1</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/blogs/voyager/2026/12/10/nasas-voyager-1-sending-data-to-earth-again/" target="_blank" rel="noopener noreferrer"><span>NASA Voyager 1 Dec 2026 Update</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/mission/voyager/voyager-1s-pale-blue-dot/" target="_blank" rel="noopener noreferrer"><span>NASA — Pale Blue Dot</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/solar-system/oort-cloud/facts/" target="_blank" rel="noopener noreferrer"><span>NASA — Oort Cloud Facts</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <p class="sub-label">നക്ഷത്രങ്ങൾ, പ്രപഞ്ചത്തിന്റെ അതിര് &amp; ശാസ്ത്രീയ രീതികൾ</p>
+          <ul class="link-ul">
+            <li><a href="https://science.nasa.gov/exoplanets/other-stars-other-worlds/our-nearest-celestial-neighbor-an-exotic-3-star-system/" target="_blank" rel="noopener noreferrer"><span>NASA — Proxima Centauri</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/mission/parker-solar-probe/" target="_blank" rel="noopener noreferrer"><span>NASA — Parker Solar Probe</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.data.nasa.gov/features-events/data-software-highlights-october-2026" target="_blank" rel="noopener noreferrer"><span>NASA Exoplanet Data Highlights (Oct 2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/universe/galaxies/" target="_blank" rel="noopener noreferrer"><span>NASA — Galaxies</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://eventhorizontelescope.org/blog/astronomers-reveal-first-image-black-hole-heart-our-galaxy" target="_blank" rel="noopener noreferrer"><span>EHT — Sagittarius A* (May 2022)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/missions/hubble/apocalypse-when-hubble-casts-doubt-on-certainty-of-galactic-collision/" target="_blank" rel="noopener noreferrer"><span>Andromeda Merger Revision (NASA / Hubble)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/missions/webb/nasa-webb-pushes-boundaries-of-observable-universe-closer-to-big-bang/" target="_blank" rel="noopener noreferrer"><span>JWST MoM-z14 (Jan 28, 2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.esa.int/articles/about-us/directorates/science/planck/planck-science-highlights" target="_blank" rel="noopener noreferrer"><span>ESA Planck CMB Highlights</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/mission/hubble/observatory/hubble-vs-webb/" target="_blank" rel="noopener noreferrer"><span>NASA — Hubble vs. James Webb</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noopener noreferrer"><span>ESA Gaia DR4 (Dec 2, 2026)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-introduction/" target="_blank" rel="noopener noreferrer"><span>NASA — Spectroscopy 101</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/universe/overview/building-blocks/" target="_blank" rel="noopener noreferrer"><span>NASA — Universe Building Blocks</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://science.nasa.gov/exoplanets/can-we-find-life/" target="_blank" rel="noopener noreferrer"><span>NASA — Can We Find Life?</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #016 -->
+      <details class="video-card" id="v016" data-search="#016 016 ഹെഡിംഗും സത്യവും മാധ്യമം വ്യാജ വാർത്ത Fact Check 2026 Audit">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#016</span>
+              <span class="v-title">ഹെഡിംഗും സത്യവും | പ്രമുഖ മലയാളം മാധ്യമങ്ങളിലെ തെറ്റിദ്ധരിപ്പിക്കുന്ന തലക്കെട്ടുകൾ (2026 Audit)</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 26, 2026 • 09:17 • 13 നേരിട്ടുള്ള പരിശോധനാ ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=kTfXB9GE6WQ" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://www.thehindu.com/news/national/kerala/keralam-cm-satheesan-flags-impact-of-fake-news-on-media-credibility/article71834296.ece" target="_blank" rel="noopener noreferrer"><span>The Hindu (Dec 19, 2026) — Fake News &amp; Media Credibility</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.keralakaumudi.com/news-360/national/chatgpt-stock-market-investment-scam-1838744" target="_blank" rel="noopener noreferrer"><span>Keralakaumudi (Dec 19, 2026) — ChatGPT Investment Scam</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.deccanchronicle.com/southern-states/telangana/retired-govt-staffer-daughter-lose-1535-lakh-to-fake-trading-link-found-via-chatgpt-2015377" target="_blank" rel="noopener noreferrer"><span>Deccan Chronicle — ChatGPT ₹15.35 Lakh Scam</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://the420.in/chatgpt-search-leads-hyderabad-family-into-%E2%82%B915-35-lakh-fraud/" target="_blank" rel="noopener noreferrer"><span>The420.in — ChatGPT Search Scam Report</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.manoramaonline.com/global-malayali/gulf/2026/07/31/uae-e-visa-for-gcc-residents-streamlined-application-process.html" target="_blank" rel="noopener noreferrer"><span>Manorama Online (Jul 31, 2026) — UAE E-Visa</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.mathrubhumi.com/pravasi/saudi-arabia/saudi-news-fsv52fbe" target="_blank" rel="noopener noreferrer"><span>Mathrubhumi (Dec 18, 2026) — Saudi Localization</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.asianetnews.com/news-money/sbi-confirms-cyber-attack-personal-data-of-customers-leaked-on-dark-web-articleshow-g5eryxp" target="_blank" rel="noopener noreferrer"><span>Asianet News (Oct 21, 2026) — SBI Cyber Attack Report</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://malayalam.factcrescendo.com/fact-check-ksfe-introduced-dress-code-for-employees/" target="_blank" rel="noopener noreferrer"><span>Fact Crescendo (Dec 12, 2026) — KSFE Dress Code</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://malayalam.factcrescendo.com/fake-news-card-of-mediaone-displaying-the-news-regarding-the-termination-of-nri-pension/" target="_blank" rel="noopener noreferrer"><span>Fact Crescendo (Dec 9, 2026) — MediaOne Fake Card</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://malayalam.factcrescendo.com/fake-news-card-of-big-tv-with-fake-comment-of-vd-satheesan/" target="_blank" rel="noopener noreferrer"><span>Fact Crescendo (Dec 5, 2026) — Big TV Fake Card</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://malayalam.news18.com/news/kerala/misleading-posts-onam-exams-general-education-ministers-office-takes-action-against-online-channels-sbs-ws-l-785425.html" target="_blank" rel="noopener noreferrer"><span>News18 Malayalam (Aug 16, 2026) — Onam Exam Posts</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.manoramaonline.com/global-malayali/gulf/2026/07/18/uae-fake-news-law-media-outlet-probed.html" target="_blank" rel="noopener noreferrer"><span>Manorama Online (Jul 18, 2026) — UAE Fake News Probe</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.manoramaonline.com/fact-check/viral/2026/06/11/rbi-plastic-notes-clarification.html" target="_blank" rel="noopener noreferrer"><span>Manorama Online Fact Check (Jun 11, 2026) — RBI Notes</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <div class="helpline-box"><strong>സൈബർ തട്ടിപ്പ് ഹെൽപ്പ്‌ലൈൻ:</strong> 1930</div>
+        </div>
+      </details>
+
+      <!-- #015 -->
+      <details class="video-card" id="v015" data-search="#015 015 ക്രിസ്ത്യാനികളുടെ ചരിത്രം Christmas Special AD 52 Tarisappalli Coonan Cross">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#015</span>
+              <span class="v-title">കേരളത്തിലെ ക്രിസ്ത്യാനികളുടെ ചരിത്രം: AD 52 മുതൽ 2026 വരെ | Christmas Special</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 25, 2026 • 12:58 • 9 നേരിട്ടുള്ള ചരിത്രരേഖാ ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=yZM6Ws2jIwk" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://www.britannica.com/topic/Thomas-Christians" target="_blank" rel="noopener noreferrer"><span>Britannica — Thomas Christians</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Quilon_Syrian_copper_plates" target="_blank" rel="noopener noreferrer"><span>Quilon Syrian (Tarisappalli) Copper Plates</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Viraraghava_copper_plate" target="_blank" rel="noopener noreferrer"><span>Vira Raghava Copper Plate</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Synod_of_Diamper" target="_blank" rel="noopener noreferrer"><span>Synod of Diamper (1599)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Coonan_Cross_Oath" target="_blank" rel="noopener noreferrer"><span>Coonan Cross Oath (1653)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.keralatourism.org/kerala-article/2026/mamballys-royal-plum-cake/1490" target="_blank" rel="noopener noreferrer"><span>Kerala Tourism — Mambally's Royal Plum Cake</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.census2011.co.in/data/religion/state/32-kerala.html" target="_blank" rel="noopener noreferrer"><span>Census of India 2011 — Kerala</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.thehindu.com/news/national/kerala/sharp-increase-in-student-migration-catapults-total-emigrants-from-kerala-to-22-million/article68289696.ece" target="_blank" rel="noopener noreferrer"><span>The Hindu — Kerala Migration Survey 2023</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.cwds.ac.in/wp-content/uploads/2024/11/TranscendingBoundaries.pdf" target="_blank" rel="noopener noreferrer"><span>CWDS Study on Malayali Nurses (PDF)</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #014 -->
+      <details class="video-card" id="v014" data-search="#014 014 ഡിജിറ്റൽ അറസ്റ്റ് സൈബർ തട്ടിപ്പ് 818 കോടി 1930 cybercrime sancharsaathi RBI DPDP">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#014</span>
+              <span class="v-title">ഡിജിറ്റൽ അറസ്റ്റ് വ്യാജം! കേരളത്തിൽ ₹818 കോടി നഷ്ടം, യഥാർത്ഥ കേസുകളും നിയമരക്ഷയും</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 24, 2026 • 31:34 • 2 ഔദ്യോഗിക പോർട്ടൽ ലിങ്കുകൾ + റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=Iuq6F3aut8E" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">ഔദ്യോഗിക പരാതി പോർട്ടലുകൾ</p>
+          <ul class="link-ul">
+            <li><a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer"><span>National Cyber Crime Reporting Portal</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://sancharsaathi.gov.in" target="_blank" rel="noopener noreferrer"><span>ചക്ഷു / Sanchar Saathi (തട്ടിപ്പ് കോളുകൾ റിപ്പോർട്ട് ചെയ്യാൻ)</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <p class="sub-label">രേഖാ റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>Kerala Assembly (Dec 3, 2026), MHA / I4C Data, PIB India</li>
+            <li>Supreme Court Suo Motu W.P. (Criminal) No. 3 of 2025 (2026 SCC OnLine SC 1532)</li>
+            <li>BNSS 2023, RBI Zero Liability Circular (2017) &amp; Revised Directions (Jun 25, 2026), DPDP Act 2023</li>
+            <li>Onmanorama, The Hindu, ThePrint, The420.in</li>
+          </ul>
+          <div class="helpline-box"><strong>സൈബർ ക്രൈം ഹെൽപ്പ്‌ലൈൻ (Golden Hour):</strong> 1930</div>
+        </div>
+      </details>
+
+      <!-- #013 -->
+      <details class="video-card" id="v013" data-search="#013 013 വ്യാജ ഫേസ് ക്രീം മേക്കപ്പ് മെർക്കുറി വൃക്ക തകരാർ Operation Soundarya Cosmetics Rules 2020 1915">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#013</span>
+              <span class="v-title">വ്യാജ ഫേസ് ക്രീമും മേക്കപ്പും: വൃക്ക തകരാർ! | 12,500 ppm മെർക്കുറി സത്യം</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 23, 2026 • 20:36 • ഔദ്യോഗിക റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=or2zecHv5zg" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">പ്രധാന ഉറവിടങ്ങൾ (റഫറൻസുകൾ)</p>
+          <ul class="ref-ul">
+            <li>The Hindu (Nov 23, 2026), Indian Express (Nov 23, 2026), The South First (Nov 30, 2026)</li>
+            <li>Kerala Drugs Control Dept (Operation Soundarya), CDSCO Cosmetics Rules 2020</li>
+            <li>Minamata Convention (2018), Frontiers in Medicine (2025), Nephrology (2024), IADVL Kerala</li>
+          </ul>
+          <div class="helpline-box"><strong>ഉപഭോക്തൃ പരാതി ഹെൽപ്പ്‌ലൈൻ:</strong> 1915 (National Consumer Helpline)</div>
+        </div>
+      </details>
+
+      <!-- #012 -->
+      <details class="video-card" id="v012" data-search="#012 012 പ്രേതങ്ങൾ മുത്തശ്ശി കഥ Sleep Paralysis Infrasound Carbon Monoxide Pareidolia">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#012</span>
+              <span class="v-title">പ്രേതങ്ങൾ ശരിക്കും ഉണ്ടോ? | മുത്തശ്ശി കഥയും ശാസ്ത്രത്തെ ഞെട്ടിച്ച 3 സത്യങ്ങളും</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 22, 2026 • 22:32 • 6 ശാസ്ത്രീയ പഠന റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=qxnx4rN0tDg" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">പഠന റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>The British Museum &amp; Irving Finkel (2021), "The First Ghosts" — Babylonian Clay Tablet (c. 1500 BCE)</li>
+            <li>PMC7774913 (2020) &amp; MEG Study (2009) — Face Pareidolia &amp; Fusiform Face Area (165 ms)</li>
+            <li>Vic Tandy &amp; Tony Lawrence (1998), JSPR Vol. 62, No. 851 — Infrasound ~19 Hz</li>
+            <li>Dr. William H. Wilmer (1921), American Journal of Ophthalmology, 4(10):73–79 — CO Poisoning</li>
+            <li>Blanke et al. (2014), Current Biology (DOI: 10.1016/j.cub.2014.09.049) — Feeling of a Presence</li>
+            <li>Sharpless &amp; Barber (2011), Sleep Medicine Reviews, 15(5) &amp; NCBI StatPearls (NBK562322)</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #011 -->
+      <details class="video-card" id="v011" data-search="#011 011 അന്ധവിശ്വാസം നിയമം Drugs Magic Remedies 51A(h) പാമ്പുകടി NCRB">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#011</span>
+              <span class="v-title">അന്ധവിശ്വാസം: സത്യവും തട്ടിപ്പും നിയമവും | കേരളത്തിൽ നടക്കുന്നത് എന്ത്?</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 21, 2026 • 16:39 • 10 നിയമ / ശാസ്ത്ര റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=U6Y-JZOlC-o" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">പ്രധാന ഉറവിടങ്ങൾ (റഫറൻസുകൾ)</p>
+          <ul class="ref-ul">
+            <li>Constitution of India — Article 51A(h) (42nd Amendment, 1976)</li>
+            <li>Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954 (Act 21 of 1954)</li>
+            <li>Kerala Law Reforms Commission — Draft Anti-Superstition Bill (2019), Section 15</li>
+            <li>Kerala High Court Affidavit (The Hindu, Aug 5, 2025) &amp; Interim Directive (Jan 2026)</li>
+            <li>NCRB Data (2014–2016), cited in IJCRT 2025</li>
+            <li>Suraweera et al. (2020), Million Death Study / eLife &amp; WHO India — Snakebite mortality</li>
+            <li>NCRA / TIFR (Yogesh Wadadekar) &amp; NASA Science Solar Eclipse Eye Safety Guidelines</li>
+            <li>Cognitive Processing (2021) — DOI: 10.1007/s10339-021-01025-6 (Placebo &amp; Superstition)</li>
+          </ul>
+          <div class="helpline-box"><strong>ഹെൽപ്പ്‌ലൈനുകൾ:</strong> എമർജൻസി: 112 • സൈബർ തട്ടിപ്പ്: 1930</div>
+        </div>
+      </details>
+
+      <!-- #010 -->
+      <details class="video-card" id="v010" data-search="#010 010 ഖുർആൻ ഇസ്‌ലാമിക ശാസ്ത്രം സുവർണ്ണകാലം Part 4 Optics Ibn Sina">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#010</span>
+              <span class="v-title">ഖുർആനും ഇസ്‌ലാമിക ശാസ്ത്രവും vs ആധുനിക ശാസ്ത്രം | സുവർണ്ണകാല സത്യങ്ങൾ | Part 4</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 20, 2026 • 13:25 • 4 നേരിട്ടുള്ള ലിങ്കുകൾ + റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=4fKLQ6YeiCQ" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://arxiv.org/abs/1807.06209" target="_blank" rel="noopener noreferrer"><span>Planck Collaboration (2020) — CMB / Cosmological Parameters (arXiv)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.loc.gov/item/2021666184/" target="_blank" rel="noopener noreferrer"><span>Library of Congress — Historical Arabic Scientific Manuscript</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Book_of_Optics" target="_blank" rel="noopener noreferrer"><span>Ibn al-Haytham — Book of Optics</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13186314/" target="_blank" rel="noopener noreferrer"><span>NCBI / PMC Reference Article</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <p class="sub-label">അധിക റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>Hubble (1929), Ibn Sina (1025), ഖുർആൻ സൂക്ത റഫറൻസുകൾ</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #009 -->
+      <details class="video-card" id="v009" data-search="#009 009 ബൈബിൾ ക്രിസ്തുമതം ഗലീലിയോ ബിഗ് ബാംഗ് Part 3 Lemaitre Vatican Mendel">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#009</span>
+              <span class="v-title">ബൈബിളും ക്രിസ്തുമതവും vs ആധുനിക ശാസ്ത്രം | ഗലീലിയോ മുതൽ ബിഗ് ബാംഗ് വരെ | Part 3</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 19, 2026 • 13:16 • 7 നേരിട്ടുള്ള ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=Y6zXG-CKznM" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://www.biblegateway.com/passage/?search=Genesis%201&amp;version=ESV" target="_blank" rel="noopener noreferrer"><span>Genesis 1 (ESV, BibleGateway)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.esv.org/Isaiah+40:22;Job+26:7/" target="_blank" rel="noopener noreferrer"><span>Isaiah 40:22 &amp; Job 26:7 (ESV)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Georges_Lema%C3%AEtre" target="_blank" rel="noopener noreferrer"><span>Georges Lemaître (Big Bang Pioneer)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://arxiv.org/abs/1807.06209" target="_blank" rel="noopener noreferrer"><span>Planck Collaboration (2020, arXiv)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.pas.va/en/magisterium/saint-john-paul-ii/1992-31-october.html" target="_blank" rel="noopener noreferrer"><span>Pontifical Academy of Sciences — 1992 Galileo Address</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="http://www.esp.org/foundations/genetics/classical/gm-65.pdf" target="_blank" rel="noopener noreferrer"><span>Gregor Mendel (1865) — Genetics Paper (PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.vatican.va/content/francesco/en/speeches/2014/october/documents/papa-francesco_20141027_plenaria-accademia-scienze.html" target="_blank" rel="noopener noreferrer"><span>Vatican — Pope Francis 2014 Academy of Sciences Address</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #008 -->
+      <details class="video-card" id="v008" data-search="#008 008 വേദങ്ങൾ ഭഗവദ്ഗീത ശാസ്ത്രം Part 2 Aryabhata Rigveda">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#008</span>
+              <span class="v-title">വേദങ്ങളും ഭഗവദ്ഗീതയും vs ആധുനിക ശാസ്ത്രം | സത്യവും മിത്തും തെളിവുകളോടെ | Part 2</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 18, 2026 • 15:18 • 5 നേരിട്ടുള്ള ലിങ്കുകൾ + റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=xkYUylFyFjw" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://www.holy-bhagavad-gita.org/chapter/2/verse/20/" target="_blank" rel="noopener noreferrer"><span>Bhagavad Gita — Chapter 2, Verse 20</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.holy-bhagavad-gita.org/chapter/2/verse/22/" target="_blank" rel="noopener noreferrer"><span>Bhagavad Gita — Chapter 2, Verse 22</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://en.wikipedia.org/wiki/Aryabhata" target="_blank" rel="noopener noreferrer"><span>Aryabhata</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11527508/" target="_blank" rel="noopener noreferrer"><span>NCBI / PMC Study (PMC11527508)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://arxiv.org/abs/1807.06209" target="_blank" rel="noopener noreferrer"><span>Planck Collaboration (2020, arXiv)</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <p class="sub-label">അധിക റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>Rigveda 10.129, Katha Upanishad, Brihadaranyaka Upanishad</li>
+            <li>DOI: 10.1097/GOX.0000000000005715, Acta Ophthalmol 2014</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #007 -->
+      <details class="video-card" id="v007" data-search="#007 007 മതവും ശാസ്ത്രവും Religion vs Science Part 1 Big Bang Darwin">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#007</span>
+              <span class="v-title">മതവും ശാസ്ത്രവും: ശത്രുക്കളോ മിത്രങ്ങളോ? | Religion vs Science Part 1</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 17, 2026 • 13:22 • ശാസ്ത്രീയ / ഗ്രന്ഥ റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=CMw5lQFEFr4" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>Lemaître (1927), Hubble (1929), Penzias &amp; Wilson (1965), Planck (2020) arXiv:1807.06209</li>
+            <li>Darwin (1859), Parnia et al. (2014)</li>
+            <li>Rigveda 10.129, Genesis 1:1, Quran 21:30 &amp; 51:47</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #006 -->
+      <details class="video-card" id="v006" data-search="#006 006 പുരുഷന്മാരുടെ നിയമങ്ങൾ കള്ളക്കേസ് Arnesh Kumar BNS BNSS Men Legal Rights 15100 1930">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#006</span>
+              <span class="v-title">കള്ളക്കേസിൽ കുടുങ്ങിയ പുരുഷന്മാർ അറിഞ്ഞിരിക്കേണ്ട നിയമങ്ങൾ! | Men's Legal Rights</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 17, 2026 • 10:27 • സുപ്രീം കോടതി &amp; നിയമ റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=NyUICiZGWPI" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">നിയമ റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>Arnesh Kumar v. State of Bihar (2014) 8 SCC 273</li>
+            <li>K. Srinivas Rao v. D.A. Deepa (SC 2013) &amp; Rajnesh v. Neha (2021) 2 SCC 324</li>
+            <li>BNSS 2023 Sec 35(3), 187, 482, 528 • BNS 2023 Sec 248, 227, 228, 356</li>
+            <li>BSA 2023 • Family Courts Act Sec 9</li>
+          </ul>
+          <div class="helpline-box"><strong>ഹെൽപ്പ്‌ലൈനുകൾ:</strong> സൗജന്യ നിയമസഹായം (NALSA/KELSA): 15100 • സൈബർ ക്രൈം: 1930</div>
+        </div>
+      </details>
+
+      <!-- #005 -->
+      <details class="video-card" id="v005" data-search="#005 005 സ്ത്രീകളുടെ അവകാശങ്ങൾ PWDVA Maya Gopinathan BNS BNSS Women Legal Rights 181 15100">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#005</span>
+              <span class="v-title">കേരളത്തിലെ 80% സ്ത്രീകൾക്കും അറിയാത്ത നിയമങ്ങൾ! | സ്ത്രീകളുടെ അവകാശങ്ങൾ</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 16, 2026 • 14:53 • സുപ്രീം കോടതി &amp; നിയമ റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=WPEpmSx_Or0" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">നിയമ റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>Maya Gopinathan v. Anoop S.B. (2024 INSC 334)</li>
+            <li>PWDVA 2005 — Sec 3, 17, 19, 2(q)</li>
+            <li>BNS 2023 Sec 85, 86 • BNSS 2023 Sec 43(5), 144, 173, 179</li>
+            <li>Legal Services Authorities Act 1987 Sec 12(c)</li>
+          </ul>
+          <div class="helpline-box"><strong>ഹെൽപ്പ്‌ലൈനുകൾ:</strong> നിയമസഹായം: 15100 • വനിതാ ഹെൽപ്പ്‌ലൈൻ: 181 • എമർജൻസി: 112 • സൈബർ ക്രൈം: 1930</div>
+        </div>
+      </details>
+
+      <!-- #004 -->
+      <details class="video-card" id="v004" data-search="#004 004 ലോൺ വീട് കാർ RBI KFS Pre-payment RERA Home Car Loan">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#004</span>
+              <span class="v-title">വീടും കാറും ലോണെടുക്കും മുമ്പ് ഇത് കാണുക! | Home &amp; Car Loan Traps (2026)</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 16, 2026 • 07:23 • 1 ഔദ്യോഗിക ലിങ്ക് + RBI / നിയമ റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=XBZUkKH4qD8" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://rera.kerala.gov.in" target="_blank" rel="noopener noreferrer"><span>Kerala RERA ഔദ്യോഗിക പോർട്ടൽ</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+          <p class="sub-label">RBI &amp; നിയമ റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>RBI Key Facts Statement (KFS) Circular: RBI/2024-25/18 (Apr 15, 2024)</li>
+            <li>RBI Pre-payment Circular: RBI/2025-26/64 (Jan 1, 2026)</li>
+            <li>CMVR 1989 Rule 61 Form 35 &amp; Motor Vehicles Act Sec 51</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #003 -->
+      <details class="video-card" id="v003" data-search="#003 003 സ്വർണ്ണം Gold Loan Digital Gold ETF IBJA World Gold Council SEBI RBI">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#003</span>
+              <span class="v-title">₹1 ലക്ഷം സ്വർണ്ണം വാങ്ങുമ്പോൾ അപ്പോൾത്തന്നെ ₹18,110 നഷ്ടമോ? | Gold Loan, Digital Gold &amp; ETF</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 15, 2026 • 06:39 • ഔദ്യോഗിക റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=h6N1dHjKwLM" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">റഫറൻസുകൾ</p>
+          <ul class="ref-ul">
+            <li>IBJA 2026 Gold Rates</li>
+            <li>World Gold Council (Q3 2026)</li>
+            <li>RBI Household Finance Report &amp; SEBI Digital Gold Warning</li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #002 -->
+      <details class="video-card" id="v002" data-search="#002 002 പ്രവാസി ഗൾഫ് NORKA KMS Pravasi Reality">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#002</span>
+              <span class="v-title">20 വർഷം ഗൾഫിൽ പണിയെടുത്തിട്ടും പ്രവാസിക്ക് ഒന്നുമില്ലാത്തത് എന്തുകൊണ്ട്? | The Pravasi Reality -2026</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 13, 2026 • 13:09 • 5 നേരിട്ടുള്ള ഔദ്യോഗിക / ഗവേഷണ ലിങ്കുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=hJviJe8TOWY" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <ul class="link-ul">
+            <li><a href="https://iimad.org/wp-content/uploads/2024/06/KMS-2023-Report.pdf" target="_blank" rel="noopener noreferrer"><span>IIMAD — Kerala Migration Survey 2023 Report (PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://iimad.org/wp-content/uploads/2025/06/IIMAD-Working-Paper-14-1.pdf" target="_blank" rel="noopener noreferrer"><span>IIMAD — Working Paper 14 (2025, PDF)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://norkaroots.kerala.gov.in/ndprem" target="_blank" rel="noopener noreferrer"><span>NORKA Roots — NDPREM Portal</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://www.thehindu.com/news/national/kerala/keralam-government-sanctions-32-crore-for-pravasi-welfare-pensions-ahead-of-onam/article71380933.ece" target="_blank" rel="noopener noreferrer"><span>The Hindu — Pravasi Welfare Pensions (₹32 Crore)</span><span class="ext">Open ↗</span></a></li>
+            <li><a href="https://m.thewire.in/article/rights/norka-care-kerala-migrant-workers-insurance" target="_blank" rel="noopener noreferrer"><span>The Wire — NORKA Care Insurance</span><span class="ext">Open ↗</span></a></li>
+          </ul>
+        </div>
+      </details>
+
+      <!-- #001 -->
+      <details class="video-card" id="v001" data-search="#001 001 ആശുപത്രി ബില്ല് മെഡിക്കൽ കൊള്ള ഇൻഷുറൻസ് IRDAI NPPA Jan Aushadhi MEDISEP">
+        <summary>
+          <div>
+            <div class="v-head">
+              <span class="v-num">#001</span>
+              <span class="v-title">ഒരു ആശുപത്രി ബില്ലിൽ കുടുംബം കടക്കെണിയിലാകും! നമ്മൾ അറിയാത്ത മെഡിക്കൽ കൊള്ളയും നിയമങ്ങളും</span>
+            </div>
+            <span class="v-meta">ഡിസംബർ 11, 2026 • 16:08 • 10 സർക്കാർ / കോടതി റഫറൻസുകൾ</span>
+          </div>
+          <span class="arrow">⌄</span>
+        </summary>
+        <div class="source-list">
+          <div class="watch-row"><a class="yt-watch-btn" href="https://www.youtube.com/watch?v=9rLcVwSRIzU" target="_blank" rel="noopener noreferrer">YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>
+          <p class="sub-label">പ്രധാന ഉറവിടങ്ങൾ (റഫറൻസുകൾ)</p>
+          <ul class="ref-ul">
+            <li>National Health Accounts (NHA) Estimates 2023–24 (2026) &amp; NSS 75th Round Report No. 586</li>
+            <li>NFHS-6 Kerala &amp; Kerala Economic Review 2025</li>
+            <li>PMBI Jan Aushadhi Price List (Dec 2026) &amp; NPPA S.O. 5690(E) (Oct 2026)</li>
+            <li>IRDAI Annual Report 2024–25 &amp; Master Circulars</li>
+            <li>Kerala High Court: 2025:KER:44533</li>
+            <li>NITI Aayog Fiscal Health Index 2026</li>
+            <li>Kerala Finance Dept Circular No. 26/2026/Fin (MEDISEP)</li>
+          </ul>
+        </div>
+      </details>
+
+    </div>
+
+    <div class="no-results" id="noResults">
+      ഈ തിരയലുമായി ചേരുന്ന വീഡിയോകൾ കണ്ടെത്തിയില്ല. നമ്പർ (ഉദാ: <strong>#019</strong>) അല്ലെങ്കിൽ വിഷയത്തിന്റെ പേര് നൽകി വീണ്ടും ശ്രമിക്കുക.
+    </div>
+
+    <div class="section-head" style="margin-top: 30px;">
+      <h2>ഉടൻ വരുന്നത് / Scheduled (ഡിസംബർ 31 – ജനുവരി 7)</h2>
+      <span>നമ്പർ അപ്‌ഡേറ്റ് ചെയ്യാനുള്ളത്</span>
+    </div>
+
+    <!-- Scheduled: പാർട്ടിയോ? രാജ്യമോ? (20 official URLs preserved safely) -->
+    <details class="video-card" id="upcoming-party-country" data-search="പാർട്ടിയോ രാജ്യമോ ഭരണഘടന സുപ്രീം കോടതി ADR PRS PIB Scheduled">
       <summary>
         <div>
           <div class="v-head">
-            <span class="v-num">#01</span>
+            <span class="v-num upcoming">Scheduled</span>
             <span class="v-title">പാർട്ടിയോ? രാജ്യമോ? | രാജ്യം മാറേണ്ടതുണ്ടോ?</span>
           </div>
-          <span class="v-meta">ഡിസംബർ 2026 • 20 ഔദ്യോഗിക രേഖകൾ (ഭരണഘടന, സുപ്രീം കോടതി, ADR, PRS, PIB)</span>
+          <span class="v-meta">ഉടൻ പ്രസിദ്ധീകരിക്കുന്നത് • 20 ഔദ്യോഗിക രേഖകൾ (ഭരണഘടന, സുപ്രീം കോടതി, ADR, PRS, PIB)</span>
         </div>
         <span class="arrow">⌄</span>
       </summary>
       <div class="source-list">
         <p class="source-note">എല്ലാ ലിങ്കുകളും അതാത് ഒറിജിനൽ സർക്കാർ / കോടതി / ഗവേഷണ വെബ്സൈറ്റുകളിലേക്ക് നേരിട്ടാണ് തുറക്കുന്നത്.</p>
-        <ul>
+        <ul class="link-ul">
           <li><a href="https://indiankanoon.org/doc/568164/" target="_blank" rel="noopener noreferrer"><span>Constitution of India — Article 84</span><span class="ext">Open ↗</span></a></li>
           <li><a href="https://www.constitutionofindia.net/articles/article-173-qualification-for-membership-of-the-state-legislature/" target="_blank" rel="noopener noreferrer"><span>Constitution of India — Article 173</span><span class="ext">Open ↗</span></a></li>
           <li><a href="https://indiankanoon.org/doc/1921648/" target="_blank" rel="noopener noreferrer"><span>Constituent Assembly Debates (18 May 1949)</span><span class="ext">Open ↗</span></a></li>
@@ -325,5 +1029,26 @@
       <p style="margin-top: 6px; font-size: 12px;">ഈ പേജ് ഒരു PDF-ഉം സ്വയം ഹോസ്റ്റ് ചെയ്യുന്നില്ല; എല്ലാ ലിങ്കുകളും അതാത് ഒഫീഷ്യൽ സൈറ്റുകളിലേക്ക് നേരിട്ടാണ് പോകുന്നത്.</p>
     </footer>
   </main>
+
+  <script>
+    const input = document.getElementById('videoSearch');
+    const cards = Array.from(document.querySelectorAll('details.video-card'));
+    const noResults = document.getElementById('noResults');
+
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      let shown = 0;
+      cards.forEach(card => {
+        const hay = (card.dataset.search + ' ' + card.textContent).toLowerCase();
+        const match = !q || hay.includes(q);
+        card.classList.toggle('hidden', !match);
+        if (match) {
+          shown++;
+          if (q && card.id !== 'upcoming-party-country') card.open = true;
+        }
+      });
+      noResults.style.display = shown === 0 ? 'block' : 'none';
+    });
+  </script>
 </body>
 </html>
