@@ -526,7 +526,45 @@
     "category_label": "അന്വേഷണം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=zn2DJHDH_CA",
     "keywords": "#029 029 EP 08 Grand Finale വാഗ്ദാനവും യാഥാർത്ഥ്യവും കേരളത്തിന്റെ 30 വർഷങ്ങൾ 1996 2026 Manifesto Audit Scorecard 38 promises",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "30-വർഷ ഓഡിറ്റ് പ്രധാന ഔദ്യോഗിക രേഖാ സമാഹാരം (1996–2026)",
+        "items": [
+          {
+            "label": "Kerala Legislature — മുഖ്യമന്ത്രിമാരും മന്ത്രിസഭകളും (1996–2026)",
+            "url": "https://www.niyamasabha.org/codes/ginfo_5.htm"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2025 (Volume 1 PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2024 (Volume 1 PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2025-02/ER_2024EngVol%201.pdf.pdf"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 1 (10-വർഷ സാമ്പത്തിക ഓഡിറ്റ്)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/1"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 3 (KIIFB & KSSPL ബാധ്യതകൾ)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/3"
+          },
+          {
+            "label": "PRS India — Kerala Budget Analysis 2026–27",
+            "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+          },
+          {
+            "label": "NITI Aayog — SDG India Index & Dashboard",
+            "url": "https://sdgindiaindex.niti.gov.in/"
+          },
+          {
+            "label": "ECI — Kerala Legislative Assembly Election 2026 Report (PDF)",
+            "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/5-Performance_of_Political_Parties_1778164525.pdf"
+          }
+        ]
+      }
+    ],
     "references": [
       "1996 മെയ് 20 – 2026 മെയ് 6 കാലാവധി പൂർത്തിയാക്കിയ 6 കേരള സർക്കാരുകളുടെ 38 പ്രധാന വാഗ്ദാനങ്ങളുടെ ഓഡിറ്റ്",
       "അന്തിമ സ്കോർകാർഡ്: പൂർണ്ണമായി പാലിച്ചത് 12/38 (31.6%), ഭാഗികം 19/38 (50.0%), പാലിച്ചില്ല/വൈകി 7/38 (18.4%)"
@@ -550,7 +588,49 @@
     "category_label": "നിയമം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=19h6nrJ-Lgo",
     "keywords": "#028 028 EP 07 വാഗ്ദാനവും യാഥാർത്ഥ്യവും ജനകീയാസൂത്രണം കുടുംബശ്രീ EPEP PDS NITI Aayog SDG Lokayukta 2022",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "വികേന്ദ്രീകരണം, ക്ഷേമപദ്ധതികൾ, SDG & നിയമസഭാ രേഖകൾ",
+        "items": [
+          {
+            "label": "Kerala SPB — Working Group Report on Decentralised Planning Process (PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/inline-files/Working%20Group%20Report%20on%20Decentralised%20Planning%20Process.pdf"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2025 (പെൻഷൻ, കുടുംബശ്രീ & PDS — PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "LSGD Kerala — Extreme Poverty Eradication Project (EPEP) ഔദ്യോഗിക പേജ്",
+            "url": "https://lsgd.kerala.gov.in/en/priority-projects-initiatives/epep/"
+          },
+          {
+            "label": "Kerala Civil Supplies Department — Public Distribution System (PDS) Portal",
+            "url": "https://civilsupplieskerala.gov.in/"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 3 (KSSPL ക്ഷേമപെൻഷൻ കടം)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/3"
+          },
+          {
+            "label": "NITI Aayog — SDG India Index & Dashboard",
+            "url": "https://sdgindiaindex.niti.gov.in/"
+          },
+          {
+            "label": "Govt. of Kerala — SDG Portal",
+            "url": "https://sdg.kerala.gov.in/"
+          },
+          {
+            "label": "NITI Aayog — National Multidimensional Poverty Index 2023 (PDF)",
+            "url": "https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf"
+          },
+          {
+            "label": "PRS India — Kerala Lok Ayukta (Amendment) Bill, 2022 (Bill No. 133 PDF)",
+            "url": "https://prsindia.org/files/bills_acts/bills_states/kerala/2022/Bill%20No.%20133%20of%202022%20KRL.pdf"
+          }
+        ]
+      }
+    ],
     "references": [
       "1996 ജനകീയാസൂത്രണ പ്രസ്ഥാനം & കുടുംബശ്രീ (48 ലക്ഷം വനിതകൾ)",
       "സാമൂഹിക സുരക്ഷാ പെൻഷൻ & പൊതുവിതരണ ശൃംഖല (13,858 റേഷൻ കടകൾ)",
@@ -576,7 +656,37 @@
     "category_label": "സാമ്പത്തികം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=Mc5Oo1eG_x4",
     "keywords": "#027 027 EP 06 വാഗ്ദാനവും യാഥാർത്ഥ്യവും കൃഷി വ്യവസായം പരിസ്ഥിതി BRAP 2024 PDNA Wayanad Chooralmala Brahmapuram CAG",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "കൃഷി, വ്യവസായം, CAG ഓഡിറ്റ് & ദുരന്ത രേഖകൾ",
+        "items": [
+          {
+            "label": "Kerala SPB — Economic Review 2025 (കൃഷി & നെൽകൃഷി കണക്കുകൾ — PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "Govt. of Kerala (Invest Kerala) — BRAP Ease of Doing Business Top Achiever",
+            "url": "https://investkerala2025.kerala.gov.in/top-achiever-in-ease-of-doing-business"
+          },
+          {
+            "label": "PIB — Udyog Samagam 2025 & DPIIT BRAP Reforms",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2188992"
+          },
+          {
+            "label": "CAG Kerala (AG Audit I) — State Public Sector Undertakings (PSU) Audit Reports",
+            "url": "https://cag.gov.in/ag1/kerala/en/audit-report?sector%5B0%5D=29"
+          },
+          {
+            "label": "CAG Report No. 9 of 2022 — Waste Management in Urban Local Bodies / Brahmapuram (Tabled Sep 2023)",
+            "url": "https://cag.gov.in/ag2/kerala/en/audit-report/details/119279"
+          },
+          {
+            "label": "The Hindu — Wayanad Landslides: 298 Deaths Reported in Parliament (Apr 2025)",
+            "url": "https://www.thehindu.com/news/national/kerala/298-persons-killed-in-wayanad-landslides-govt-tells-parliament/article69401371.ece"
+          }
+        ]
+      }
+    ],
     "references": [
       "Kerala Economic Review 2025 — കാർഷിക മേഖല & നെൽകൃഷി ഭൂവിസ്തൃതിയിലെ 68% ഇടിവ് (1990–2025)",
       "DPIIT BRAP 2024 (Ease of Doing Business) & CAG കണക്ക് (131 പൊതുമേഖലാ സ്ഥാപനങ്ങളിൽ 63 എണ്ണം നഷ്ടത്തിൽ)",
@@ -601,7 +711,41 @@
     "category_label": "ചരിത്രം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=7lxfYKLADvQ",
     "keywords": "#026 026 EP 05 വാഗ്ദാനവും യാഥാർത്ഥ്യവും കേരള മോഡൽ ആരോഗ്യം വിദ്യാഭ്യാസം SRS Aardram NHA OOPE CAG 6/2024 AISHE NIRF",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "ആരോഗ്യ & ഉന്നതവിദ്യാഭ്യാസ ഔദ്യോഗിക ഓഡിറ്റ് രേഖകൾ",
+        "items": [
+          {
+            "label": "CAG Report No. 6 of 2024 — Kerala Public Health Infrastructure Audit (Tabled Jan 2025)",
+            "url": "https://cag.gov.in/en/audit-report/details/121360"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 1 (SRS IMR & ആയുർദൈർഘ്യം)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/1"
+          },
+          {
+            "label": "NHSRC / MoHFW — National Health Accounts (NHA) Estimates Report (PDF)",
+            "url": "https://nhsrcindia.org/sites/default/files/2024-09/NHA%202021-22.pdf"
+          },
+          {
+            "label": "The Hindu — NHA Estimates: Rising Out-of-Pocket Expenditure (OOPE) in Kerala",
+            "url": "https://www.thehindu.com/news/national/kerala/nha-estimates-show-rising-out-of-pocket-expenditure-declining-government-spending-on-health-in-keralam/article71708671.ece"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2025 (സ്കൂൾ & ആരോഗ്യ മേഖല — PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "MoE — All India Survey on Higher Education (AISHE) Portal",
+            "url": "https://aishe.gov.in/"
+          },
+          {
+            "label": "MoE — National Institutional Ranking Framework (NIRF) Portal",
+            "url": "https://www.nirfindia.org/"
+          }
+        ]
+      }
+    ],
     "references": [
       "SRS ആരോഗ്യ സൂചികകൾ, ആർദ്രം & ഇ-ഹെൽത്ത് മിഷൻ",
       "NHA 2023–24 ചികിത്സാചെലവ് (OOPE Paradox) & CAG Report No. 6/2024",
@@ -626,7 +770,49 @@
     "category_label": "സാമ്പത്തികം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=_DIGSROwR2I",
     "keywords": "#025 025 EP 04 വാഗ്ദാനവും യാഥാർത്ഥ്യവും തൊഴിൽ യുവജനങ്ങൾ പ്രവാസം MoSPI PLFS IT PSC KMS 2023 NORKA",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "തൊഴിൽ, IT, സ്റ്റാർട്ടപ്പ് & പ്രവാസി സർവ്വേ രേഖകൾ",
+        "items": [
+          {
+            "label": "PIB / MoSPI — PLFS Annual Report 2025 (PRID 2246009)",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2246009"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2025 (Volume 1 PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "IIMAD / GIFT — Kerala Migration Survey (KMS) 2023 Preliminary Report",
+            "url": "https://iimad.org/publications/kerala-migration-survey-2023-preliminary-report/"
+          },
+          {
+            "label": "Kerala Data Portal — District-wise Emigrants in Kerala (KMS)",
+            "url": "https://www.datahub.kerala.gov.in/charts/eyJpdiI6Ino5YTFFTWdyU2NpYkc3R3FtZHNzQlE9PSIsInZhbHVlIjoiN2poTGdXQXY2N2FEV3QvRUllMFRnZz09IiwibWFjIjoiMWU4NzZhMmE4YTNlNTMyOTNlMzdlYzJjZmJiY2Q3MDM5ODIzYTBjNDdlZmY1NWE4MmVmNTMwMjM0MzI5NzlmNyIsInRhZyI6IiJ9"
+          },
+          {
+            "label": "Technopark Kerala — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://technopark.in/"
+          },
+          {
+            "label": "Infoparks Kerala — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://infopark.in/"
+          },
+          {
+            "label": "Kerala Startup Mission (KSUM) — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://startupmission.kerala.gov.in/"
+          },
+          {
+            "label": "Kerala Public Service Commission (PSC) — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://www.keralapsc.gov.in/"
+          },
+          {
+            "label": "NORKA Roots — പ്രവാസി ക്ഷേമ & പുനരധിവാസ പോർട്ടൽ",
+            "url": "https://norkaroots.org/"
+          }
+        ]
+      }
+    ],
     "references": [
       "MoSPI PLFS തൊഴിലില്ലായ്മ കണക്കുകൾ & IT പാർക്കുകളുടെ ₹26,765 കോടി കയറ്റുമതി",
       "സംരംഭക വർഷം (2022–2025) & കേരള PSC നിയമനങ്ങൾ",
@@ -651,7 +837,53 @@
     "category_label": "ചരിത്രം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=Fm5NT2irAvU",
     "keywords": "#024 024 EP 03 വാഗ്ദാനവും യാഥാർത്ഥ്യവും NH-66 Vizhinjam Vallarpadam Kochi Metro Water Metro Vande Bharat Silver Line CIAL KIAL",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "ഔദ്യോഗിക തുറമുഖ, മെട്രോ, റെയിൽ & അടിസ്ഥാന സൗകര്യ രേഖകൾ",
+        "items": [
+          {
+            "label": "Kerala SPB — Economic Review 2025 (Volume 1 PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 3 (KIIFB ഓഫ്-ബജറ്റ് വായ്പകൾ)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/3"
+          },
+          {
+            "label": "PIB — PM Dedicates Vizhinjam International Seaport to the Nation (May 2, 2025)",
+            "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2126080"
+          },
+          {
+            "label": "ET Infra — Vizhinjam Port Achieves 1.3 Million TEUs (FY 2025–26)",
+            "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/adani-vizhinjam-port-achieves-13-million-teus-in-record-time/129995801"
+          },
+          {
+            "label": "The Hindu — Vizhinjam Port Operational Benchmarks (Jan 2026)",
+            "url": "https://www.thehindu.com/news/national/kerala/vizhinjam-port-sets-new-operational-benchmarks-in-january-2026/article70594993.ece"
+          },
+          {
+            "label": "Mathrubhumi — NH-66 Works & Cost Estimates in Kerala",
+            "url": "https://english.mathrubhumi.com/news/kerala/nh-66-works-drag-in-keralam-as-costs-jump-5-05146-crore-over-original-estimate-fqjlq044"
+          },
+          {
+            "label": "Kochi Metro Rail Ltd (KMRL) — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://kochimetro.org/"
+          },
+          {
+            "label": "Kochi Water Metro — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://watermetro.co.in/"
+          },
+          {
+            "label": "Kerala Rail Development Corporation (K-Rail) — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://keralarail.com/"
+          },
+          {
+            "label": "Kannur International Airport (KIAL) — ഔദ്യോഗിക പോർട്ടൽ",
+            "url": "https://kannurairport.aero/"
+          }
+        ]
+      }
+    ],
     "references": [
       "NH-66 വീതികൂട്ടൽ (644 km), ബൈപ്പാസുകൾ & KIIFB CAG നിരീക്ഷണം",
       "വിഴിഞ്ഞം അന്താരാഷ്ട്ര തുറമുഖം (മെയ് 2, 2025 കമ്മീഷനിംഗ്) vs വല്ലാർപാടം ICTT",
@@ -676,7 +908,49 @@
     "category_label": "സാമ്പത്തികം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=qngX8qKCFW8",
     "keywords": "#023 023 EP 02 വാഗ്ദാനവും യാഥാർത്ഥ്യവും സമ്പദ്‌വ്യവസ്ഥ കടബാധ്യത CAG SFAR 2024-25 KIIFB KSSPL GST Article 293 KMS",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "CAG, ധനകാര്യ കമ്മീഷൻ, സുപ്രീം കോടതി & SPB രേഖകൾ",
+        "items": [
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 1 (വരുമാനം, ചെലവ്, കടം 2015–25)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/1"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 3 (KIIFB & KSSPL ഓഫ്-ബജറ്റ് വായ്പകൾ)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/3"
+          },
+          {
+            "label": "PRS India — Report of the 16th Finance Commission (2026–31 Summary)",
+            "url": "https://prsindia.org/policy/report-summaries/report-of-the-16th-finance-commission-for-2026-31"
+          },
+          {
+            "label": "PRS India — Kerala Budget Analysis 2026–27",
+            "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+          },
+          {
+            "label": "PRS India — Kerala Fiscal Responsibility Act, 2003 (PDF)",
+            "url": "https://prsindia.org/files/bills_acts/acts_states/kerala/2003/2003KERALA29.pdf"
+          },
+          {
+            "label": "Kerala SPB — Debt Dynamics & KIIFB Report (PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/inline-files/1.KIFFB_.PDF"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2016, Ch. 1.6 (State Finances)",
+            "url": "https://spb.kerala.gov.in/economic-review/ER2016/chapter01_06.php"
+          },
+          {
+            "label": "Supreme Court Observer — State of Kerala v. Union of India (Article 293 Case)",
+            "url": "https://www.scobserver.in/cases/extent-of-states-power-to-borrow-funds-from-union/"
+          },
+          {
+            "label": "The Hindu — Kerala Remittances & KMS Data (Apr 2026)",
+            "url": "https://www.thehindu.com/news/national/kerala/kerala-likely-to-see-20-drop-in-remittances-as-west-asia-war-drags-on/article70812146.ece"
+          }
+        ]
+      }
+    ],
     "references": [
       "CAG SFAR 2024–25 റിപ്പോർട്ട് — ശമ്പളം, പെൻഷൻ, പലിശ ചെലവുകൾ",
       "KIIFB / KSSPL ഓഫ്-ബജറ്റ് വായ്പകൾ & കേന്ദ്ര വിഹിതം / GST നഷ്ടപരിഹാരം",
@@ -701,7 +975,57 @@
     "category_label": "ചരിത്രം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=1vNArPny8BQ",
     "keywords": "#022 022 EP 01 വാഗ്ദാനവും യാഥാർത്ഥ്യവും കേരളത്തിന്റെ 30 വർഷങ്ങൾ 1996 2026 Nayanar Antony Oommen Chandy VS Pinarayi",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "ഔദ്യോഗിക നിയമസഭാ, തിരഞ്ഞെടുപ്പ് & സാമ്പത്തിക രേഖകൾ",
+        "items": [
+          {
+            "label": "Kerala Legislature — മുഖ്യമന്ത്രിമാരുടെ ഔദ്യോഗിക പട്ടിക",
+            "url": "https://www.niyamasabha.org/codes/ginfo_5.htm"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2025 (Volume 1 PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2026-01/ER%202025%20Volume1%20Eng%20final.pdf"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 2024 (Volume 1 PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/2025-02/ER_2024EngVol%201.pdf.pdf"
+          },
+          {
+            "label": "Kerala SPB — Economic Review 1997 (Historical Archive PDF)",
+            "url": "https://spb.kerala.gov.in/sites/default/files/inline-files/1997.pdf"
+          },
+          {
+            "label": "CAG SFAR Kerala 2024–25 — Chapter 1 (സാമൂഹിക & ധന സൂചികകൾ)",
+            "url": "https://www.digitalreports.cag.gov.in/sfar/kerala/chapter/1"
+          },
+          {
+            "label": "PRS India — Kerala Budget Analysis 2026–27",
+            "url": "https://prsindia.org/budgets/states/kerala-budget-analysis-2026-27"
+          },
+          {
+            "label": "PRS India — Kerala Fiscal Responsibility Act, 2003 (PDF)",
+            "url": "https://prsindia.org/files/bills_acts/acts_states/kerala/2003/2003KERALA29.pdf"
+          },
+          {
+            "label": "Govt. of Kerala — SDG Portal (NITI Aayog SDG Index)",
+            "url": "https://sdg.kerala.gov.in/"
+          },
+          {
+            "label": "NITI Aayog — National Multidimensional Poverty Index 2023 (PDF)",
+            "url": "https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf"
+          },
+          {
+            "label": "ECI — Kerala Legislative Assembly Election 2026 Report (PDF)",
+            "url": "https://www.eci.gov.in/eci-backend/public//all_files/election_report/General_Election_to_the_Legislative_Assembly_of_Kerala_2026_2026/5-Performance_of_Political_Parties_1778164525.pdf"
+          },
+          {
+            "label": "The Hindu — Kerala Assembly Election Results 2026 (Infographics)",
+            "url": "https://www.thehindu.com/elections/kerala-assembly/kerala-assembly-election-results-2026-at-a-glance-infographics/article70934411.ece"
+          }
+        ]
+      }
+    ],
     "references": [
       "1996 മെയ് 20 – 2026 മെയ് 6 കാലാവധി പൂർത്തിയാക്കിയ 6 സർക്കാരുകളുടെ (LDF/UDF) 30 വർഷത്തെ ഓഡിറ്റ് മാനദണ്ഡങ്ങൾ",
       "30 വർഷത്തെ സാമൂഹിക സൂചികകളും വരുമാന വളർച്ചയും"
