@@ -5,6 +5,21 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MALLU ALL IN ONE — @malluallinone | ഔദ്യോഗിക രേഖകളും തെളിവ് ലിങ്കുകളും</title>
   <meta name="description" content="MALLU ALL IN ONE (@malluallinone) — YouTube, Facebook, Instagram ഔദ്യോഗിക ചാനലുകളും ഓരോ വീഡിയോയുടെയും ഒറിജിനൽ സർക്കാർ / കോടതി / ശാസ്ത്ര രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും." />
+  <meta name="theme-color" content="#070d18" />
+  <link rel="canonical" href="https://malluallinone.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23070d18'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='%23f4c65c' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23f4c65c'%3EM%3C/text%3E%3Ccircle cx='49' cy='15' r='5' fill='%2322c55e'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph & Twitter Card -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="MALLU ALL IN ONE" />
+  <meta property="og:locale" content="ml_IN" />
+  <meta property="og:url" content="https://malluallinone.github.io/" />
+  <meta property="og:title" content="MALLU ALL IN ONE — @malluallinone | ഔദ്യോഗിക രേഖകളും തെളിവ് ലിങ്കുകളും" />
+  <meta property="og:description" content="MALLU ALL IN ONE (@malluallinone) — YouTube, Facebook, Instagram ഔദ്യോഗിക ചാനലുകളും ഓരോ വീഡിയോയുടെയും ഒറിജിനൽ സർക്കാർ / കോടതി / ശാസ്ത്ര രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="MALLU ALL IN ONE — @malluallinone | ഔദ്യോഗിക രേഖകളും തെളിവ് ലിങ്കുകളും" />
+  <meta name="twitter:description" content="MALLU ALL IN ONE (@malluallinone) — YouTube, Facebook, Instagram ഔദ്യോഗിക ചാനലുകളും ഓരോ വീഡിയോയുടെയും ഒറിജിനൽ സർക്കാർ / കോടതി / ശാസ്ത്ര രേഖകളുടെ നേരിട്ടുള്ള ലിങ്കുകളും." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -46,6 +61,14 @@
       min-height: 100vh;
       line-height: 1.65;
       -webkit-font-smoothing: antialiased;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 2px;
     }
 
     .wrap {
@@ -200,6 +223,20 @@
     }
 
     .policy-box summary::-webkit-details-marker { display: none; }
+
+    .policy-arrow {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      font-size: 16px;
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    .policy-box[open] .policy-arrow { transform: rotate(180deg); }
+
     .policy-box ul { list-style: none; display: grid; gap: 5px; margin-top: 10px; color: var(--text); }
     .policy-box li::before { content: "✓ "; color: var(--gold); font-weight: 700; }
 
@@ -208,7 +245,7 @@
       position: sticky;
       top: 0;
       z-index: 20;
-      background: rgba(9, 15, 29, 0.88);
+      background: rgba(9, 15, 29, 0.9);
       backdrop-filter: blur(12px);
       padding: 10px 0 12px;
       margin-bottom: 10px;
@@ -261,6 +298,9 @@
 
     .chip {
       flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
       padding: 6px 13px;
       border-radius: 999px;
       border: 1px solid rgba(255,255,255,0.12);
@@ -273,6 +313,13 @@
       transition: all 0.16s ease;
     }
 
+    .chip-count {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 700;
+      opacity: 0.78;
+    }
+
     .chip:hover { border-color: var(--gold); color: var(--text); }
     .chip.active {
       background: var(--gold);
@@ -280,6 +327,7 @@
       color: #09101d;
       font-weight: 700;
     }
+    .chip.active .chip-count { opacity: 0.85; }
 
     .section-head {
       display: flex;
@@ -292,7 +340,36 @@
     }
 
     .section-head h2 { font-size: 16.5px; color: var(--gold); font-weight: 700; }
-    .section-head span { font-size: 12px; color: var(--muted); }
+
+    .section-tools {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .section-tools span { font-size: 12px; color: var(--muted); }
+
+    .sort-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.04);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .sort-btn:hover {
+      border-color: var(--gold);
+      background: var(--gold-soft);
+    }
 
     /* Video Cards */
     details.video-card {
@@ -301,6 +378,7 @@
       border-radius: var(--radius);
       margin-bottom: 12px;
       overflow: hidden;
+      scroll-margin-top: 132px;
       transition: border-color 0.2s ease, transform 0.16s ease;
     }
 
@@ -415,6 +493,33 @@
 
     .yt-watch-btn:hover { background: #e11d48; color: #fff; }
 
+    .share-link-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--gold-soft);
+      border: 1px solid rgba(244, 198, 92, 0.32);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .share-link-btn:hover {
+      background: rgba(244, 198, 92, 0.2);
+      border-color: var(--gold);
+    }
+
+    .share-link-btn.copied {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: #86efac;
+    }
+
     .sub-label {
       font-size: 12px;
       color: var(--gold);
@@ -469,6 +574,25 @@
       color: #bbf7d0;
     }
 
+    .tel-link {
+      color: #ecfdf5;
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: rgba(134, 239, 172, 0.65);
+      text-underline-offset: 2px;
+      padding: 1px 4px;
+      border-radius: 5px;
+      background: rgba(34, 197, 94, 0.16);
+      white-space: nowrap;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .tel-link:hover {
+      background: rgba(34, 197, 94, 0.34);
+      color: #fff;
+    }
+
     .state-msg {
       text-align: center;
       padding: 28px 16px;
@@ -478,6 +602,28 @@
       border: 1px dashed var(--border);
       border-radius: 14px;
       margin: 12px 0;
+    }
+
+    .retry-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding: 9px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--gold);
+      background: var(--gold-soft);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .retry-btn:hover {
+      background: var(--gold);
+      color: #09101d;
     }
 
     /* Corrections Card */
@@ -562,6 +708,44 @@
 
     .footer strong { color: var(--gold); font-family: 'Inter', sans-serif; }
 
+    /* Floating Back-to-Top */
+    .back-to-top {
+      position: fixed;
+      right: 18px;
+      bottom: 20px;
+      z-index: 30;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: rgba(18, 29, 51, 0.94);
+      color: var(--gold-bright);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(8px);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Inter', sans-serif;
+      font-size: 18px;
+      font-weight: 800;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease, background 0.16s ease, color 0.16s ease;
+    }
+
+    .back-to-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+
+    .back-to-top:hover {
+      background: var(--gold);
+      color: #09101d;
+    }
+
     @media (max-width: 520px) {
       .channels { grid-template-columns: 1fr; }
       .ch-btn { padding: 12px; }
@@ -569,6 +753,7 @@
       .stat-num { font-size: 19px; }
       .corr-actions { flex-direction: column; }
       .corr-btn { width: 100%; }
+      .back-to-top { right: 14px; bottom: 16px; width: 40px; height: 40px; }
     }
   </style>
 </head>
@@ -616,7 +801,7 @@
     <details class="policy-box">
       <summary>
         <span>ചാനൽ നിലപാടും ഉപയോഗ നിർദ്ദേശവും</span>
-        <span style="font-size: 16px;">⌄</span>
+        <span class="policy-arrow" aria-hidden="true">⌄</span>
       </summary>
       <ul>
         <li>ഒരു രാഷ്ട്രീയ പാർട്ടിയുടെയോ വ്യക്തിയുടെയോ പക്ഷം പിടിക്കുന്നില്ല.</li>
@@ -631,19 +816,22 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
         <input type="search" id="videoSearch" placeholder="നമ്പറോ വിഷയമോ തിരയുക (ഉദാ: #019, DNA, കൈക്കൂലി, സ്വർണ്ണം)..." aria-label="Search videos and sources" />
       </div>
-      <div class="chips" id="categoryChips" aria-label="Filter by category">
-        <button class="chip active" data-cat="all" type="button">എല്ലാം</button>
-        <button class="chip" data-cat="science" type="button">ശാസ്ത്രം</button>
-        <button class="chip" data-cat="investigation" type="button">അന്വേഷണം</button>
-        <button class="chip" data-cat="law" type="button">നിയമം</button>
-        <button class="chip" data-cat="finance" type="button">സാമ്പത്തികം</button>
-        <button class="chip" data-cat="history" type="button">ചരിത്രം</button>
+      <div class="chips" id="categoryChips" role="group" aria-label="Filter by category">
+        <button class="chip active" data-cat="all" type="button" aria-pressed="true">എല്ലാം <span class="chip-count" data-count="all"></span></button>
+        <button class="chip" data-cat="science" type="button" aria-pressed="false">ശാസ്ത്രം <span class="chip-count" data-count="science"></span></button>
+        <button class="chip" data-cat="investigation" type="button" aria-pressed="false">അന്വേഷണം <span class="chip-count" data-count="investigation"></span></button>
+        <button class="chip" data-cat="law" type="button" aria-pressed="false">നിയമം <span class="chip-count" data-count="law"></span></button>
+        <button class="chip" data-cat="finance" type="button" aria-pressed="false">സാമ്പത്തികം <span class="chip-count" data-count="finance"></span></button>
+        <button class="chip" data-cat="history" type="button" aria-pressed="false">ചരിത്രം <span class="chip-count" data-count="history"></span></button>
       </div>
     </div>
 
     <div class="section-head">
       <h2>പ്രസിദ്ധീകരിച്ച വീഡിയോ രേഖകൾ</h2>
-      <span id="resultCount">ലോഡ് ചെയ്യുന്നു...</span>
+      <div class="section-tools">
+        <span id="resultCount">ലോഡ് ചെയ്യുന്നു...</span>
+        <button type="button" class="sort-btn" id="sortToggleBtn" aria-label="ക്രമം മാറ്റുക">പുതിയത് ആദ്യം ↓</button>
+      </div>
     </div>
 
     <div id="videoContainer">
@@ -668,13 +856,20 @@
     </footer>
   </main>
 
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="മുകളിലേക്ക് പോകുക" title="മുകളിലേക്ക് പോകുക">↑</button>
+
   <script>
+    const CANONICAL_BASE = 'https://malluallinone.github.io/';
     const container = document.getElementById('videoContainer');
     const searchInput = document.getElementById('videoSearch');
     const chipsWrap = document.getElementById('categoryChips');
     const resultCount = document.getElementById('resultCount');
+    const sortToggleBtn = document.getElementById('sortToggleBtn');
+    const backToTopBtn = document.getElementById('backToTopBtn');
+
     let allVideos = [];
     let activeCat = 'all';
+    let sortOrder = 'newest'; // 'newest' | 'oldest'
 
     function esc(str) {
       return String(str ?? '')
@@ -684,10 +879,99 @@
         .replace(/"/g, '&quot;');
     }
 
+    function safeUrl(raw) {
+      if (!raw || typeof raw !== 'string') return null;
+      try {
+        const parsed = new URL(raw.trim());
+        if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+          return parsed.href;
+        }
+      } catch {
+        return null;
+      }
+      return null;
+    }
+
+    function getVideoCategories(v) {
+      if (Array.isArray(v.categories) && v.categories.length) {
+        return v.categories;
+      }
+      return v.category ? [v.category] : [];
+    }
+
+    function getVideoNum(v) {
+      const m = String(v.id || '').match(/\d+/);
+      return m ? parseInt(m[0], 10) : 0;
+    }
+
+    function formatHelpline(raw) {
+      const escaped = esc(raw);
+      return escaped.replace(
+        /(^|[^:\d-])(0\d{2,4}-\d{5,8}|\d{10}|15100|1064|1930|1915|1098|1091|181|112|108|100|101)(?![:\d-])/g,
+        (_, prefix, num) => {
+          const tel = num.replace(/[^+\d]/g, '');
+          return `${prefix}<a class="tel-link" href="tel:${tel}">${num}</a>`;
+        }
+      );
+    }
+
+    async function copyText(text) {
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        try {
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch {
+          // Fall through to legacy fallback
+        }
+      }
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-9999px';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        const ok = document.execCommand('copy');
+        document.body.removeChild(ta);
+        return Boolean(ok);
+      } catch {
+        return false;
+      }
+    }
+
     function countVideoSources(v) {
-      const links = (v.link_groups || []).reduce((s, g) => s + (g.items || []).length, 0);
+      const links = (v.link_groups || []).reduce(
+        (s, g) => s + (g.items || []).filter(it => safeUrl(it.url)).length,
+        0
+      );
       const refs = (v.references || []).length;
       return { links, refs };
+    }
+
+    function matchesSearch(v, terms) {
+      if (!terms.length) return true;
+      const cleanId = String(v.id || '').replace('#', '');
+      const numId = cleanId ? String(parseInt(cleanId, 10)) : '';
+      const linkText = (v.link_groups || [])
+        .map(g => `${g.label || ''} ${(g.items || []).map(i => `${i.label || ''} ${i.url || ''}`).join(' ')}`)
+        .join(' ');
+      const hay = `${v.id || ''} ${cleanId} ${numId} ${v.title || ''} ${v.date || ''} ${v.date_iso || ''} ${v.category_label || ''} ${v.keywords || ''} ${linkText} ${(v.references || []).join(' ')} ${v.helpline || ''}`.toLowerCase();
+      return terms.every(term => hay.includes(term));
+    }
+
+    function updateChipCounts(searchMatchedVideos) {
+      const cats = ['all', 'science', 'investigation', 'law', 'finance', 'history'];
+      cats.forEach(cat => {
+        const el = chipsWrap.querySelector(`[data-count="${cat}"]`);
+        if (!el) return;
+        const count = cat === 'all'
+          ? searchMatchedVideos.length
+          : searchMatchedVideos.filter(v => getVideoCategories(v).includes(cat)).length;
+        el.textContent = `(${count})`;
+      });
     }
 
     function buildCard(v, openByDefault) {
@@ -696,13 +980,25 @@
       if (links > 0) metaParts.push(`${links} ലിങ്കുകൾ`);
       if (refs > 0) metaParts.push(`${refs} റഫറൻസുകൾ`);
 
-      const watchBtn = v.youtube
-        ? `<div class="watch-row"><a class="yt-watch-btn" href="${esc(v.youtube)}" target="_blank" rel="noopener noreferrer">▶ YouTube-ൽ വീഡിയോ കാണുക ↗</a></div>`
+      const cleanId = String(v.id || '').replace('#', '');
+      const ytUrl = safeUrl(v.youtube);
+      const watchBtn = ytUrl
+        ? `<a class="yt-watch-btn" href="${esc(ytUrl)}" target="_blank" rel="noopener noreferrer">▶ YouTube-ൽ വീഡിയോ കാണുക ↗</a>`
+        : '';
+      const shareBtn = cleanId
+        ? `<button type="button" class="share-link-btn" data-share-id="${esc(cleanId)}">🔗 ലിങ്ക് കോപ്പി ചെയ്യുക</button>`
+        : '';
+      const actionsRow = (watchBtn || shareBtn)
+        ? `<div class="watch-row">${watchBtn}${shareBtn}</div>`
         : '';
 
       const groupsHtml = (v.link_groups || []).map(g => {
+        const validItems = (g.items || [])
+          .map(it => ({ label: it.label, url: safeUrl(it.url) }))
+          .filter(it => it.url);
+        if (!validItems.length) return '';
         const heading = g.label ? `<p class="sub-label">${esc(g.label)}</p>` : '';
-        const items = (g.items || []).map(it =>
+        const items = validItems.map(it =>
           `<li><a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><span>${esc(it.label)}</span><span class="ext">Open ↗</span></a></li>`
         ).join('');
         return `${heading}<ul class="link-ul">${items}</ul>`;
@@ -713,10 +1009,9 @@
         : '';
 
       const helplineHtml = v.helpline
-        ? `<div class="helpline-box"><strong>${esc(v.helpline_label || 'ഹെൽപ്പ്‌ലൈൻ')}:</strong> ${esc(v.helpline)}</div>`
+        ? `<div class="helpline-box"><strong>${esc(v.helpline_label || 'ഹെൽപ്പ്‌ലൈൻ')}:</strong> ${formatHelpline(v.helpline)}</div>`
         : '';
 
-      const cleanId = (v.id || '').replace('#', '');
       return `
         <details class="video-card" id="v-${esc(cleanId)}"${openByDefault ? ' open' : ''}>
           <summary>
@@ -728,10 +1023,10 @@
               <span class="v-title">${esc(v.title)}</span>
               <span class="v-meta">${esc(metaParts.join(' • '))}</span>
             </div>
-            <span class="arrow">⌄</span>
+            <span class="arrow" aria-hidden="true">⌄</span>
           </summary>
           <div class="source-list">
-            ${watchBtn}
+            ${actionsRow}
             ${groupsHtml}
             ${refsHtml}
             ${helplineHtml}
@@ -740,15 +1035,26 @@
       `;
     }
 
+    function sortVideos(list) {
+      return [...list].sort((a, b) => {
+        const da = String(a.date_iso || '');
+        const db = String(b.date_iso || '');
+        let cmp = da.localeCompare(db);
+        if (cmp === 0) cmp = getVideoNum(a) - getVideoNum(b);
+        return sortOrder === 'newest' ? -cmp : cmp;
+      });
+    }
+
     function render() {
       const q = searchInput.value.trim().toLowerCase();
-      const filtered = allVideos.filter(v => {
-        if (activeCat !== 'all' && v.category !== activeCat) return false;
-        if (!q) return true;
-        const linkText = (v.link_groups || []).map(g => `${g.label} ${(g.items || []).map(i => i.label).join(' ')}`).join(' ');
-        const hay = `${v.id} ${v.title} ${v.date} ${v.category_label} ${v.keywords || ''} ${linkText} ${(v.references || []).join(' ')} ${v.helpline || ''}`.toLowerCase();
-        return hay.includes(q);
-      });
+      const terms = q.split(/\s+/).filter(Boolean);
+
+      const searchMatched = allVideos.filter(v => matchesSearch(v, terms));
+      updateChipCounts(searchMatched);
+
+      const filtered = sortVideos(
+        searchMatched.filter(v => activeCat === 'all' || getVideoCategories(v).includes(activeCat))
+      );
 
       resultCount.textContent = filtered.length === allVideos.length
         ? `${filtered.length} വീഡിയോകൾ`
@@ -759,15 +1065,48 @@
         return;
       }
 
-      const hashTarget = window.location.hash.replace('#', '').toLowerCase();
+      const hashTarget = window.location.hash.replace('#', '').replace(/^v-/i, '').toLowerCase();
       container.innerHTML = filtered.map((v, idx) => {
-        const cleanId = (v.id || '').replace('#', '').toLowerCase();
-        const shouldOpen = Boolean(q) || (hashTarget && (hashTarget === cleanId || hashTarget === `v-${cleanId}`)) || (!q && !hashTarget && activeCat === 'all' && idx === 0);
+        const cleanId = String(v.id || '').replace('#', '').toLowerCase();
+        const shouldOpen = Boolean(terms.length)
+          || (hashTarget && hashTarget === cleanId)
+          || (!terms.length && !hashTarget && activeCat === 'all' && idx === 0);
         return buildCard(v, shouldOpen);
       }).join('');
     }
 
+    function setActiveChip(cat) {
+      activeCat = cat;
+      chipsWrap.querySelectorAll('.chip').forEach(c => {
+        const isCurrent = c.dataset.cat === cat;
+        c.classList.toggle('active', isCurrent);
+        c.setAttribute('aria-pressed', String(isCurrent));
+      });
+    }
+
+    function openHashTarget() {
+      if (!window.location.hash || !allVideos.length) return;
+      const clean = window.location.hash.replace('#', '').replace(/^v-/i, '');
+      if (!clean) return;
+      let el = document.getElementById(`v-${clean}`);
+      if (!el) {
+        const exists = allVideos.some(v => String(v.id || '').replace('#', '').toLowerCase() === clean.toLowerCase());
+        if (exists) {
+          searchInput.value = '';
+          setActiveChip('all');
+          render();
+          el = document.getElementById(`v-${clean}`);
+        }
+      }
+      if (el) {
+        el.open = true;
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
     async function init() {
+      resultCount.textContent = 'ലോഡ് ചെയ്യുന്നു...';
+      container.innerHTML = `<div class="state-msg">രേഖകൾ ലോഡ് ചെയ്യുന്നു...</div>`;
       try {
         const res = await fetch('videos.json', { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -780,15 +1119,17 @@
         document.getElementById('statRefs').textContent = totalRefs;
 
         render();
-
-        if (window.location.hash) {
-          const clean = window.location.hash.replace('#', '').replace(/^v-/i, '');
-          const el = document.getElementById(`v-${clean}`);
-          if (el) { el.open = true; el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-        }
+        openHashTarget();
       } catch (err) {
         resultCount.textContent = '';
-        container.innerHTML = `<div class="state-msg">രേഖകൾ ലോഡ് ചെയ്യാനായില്ല. GitHub-ൽ <strong>index.html</strong> ഫയലിനൊപ്പം <strong>videos.json</strong> ഫയലും ഉണ്ടെന്ന് ഉറപ്പാക്കുക.</div>`;
+        container.innerHTML = `
+          <div class="state-msg">
+            <p>രേഖകൾ ലോഡ് ചെയ്യാനായില്ല. ഇന്റർനെറ്റ് കണക്ഷനോ GitHub-ലെ <strong>videos.json</strong> ഫയലോ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക.</p>
+            <button type="button" class="retry-btn" id="retryLoadBtn">വീണ്ടും ശ്രമിക്കുക ↻</button>
+          </div>
+        `;
+        const retryBtn = document.getElementById('retryLoadBtn');
+        if (retryBtn) retryBtn.addEventListener('click', init);
       }
     }
 
@@ -797,21 +1138,46 @@
     chipsWrap.addEventListener('click', (e) => {
       const btn = e.target.closest('.chip');
       if (!btn) return;
-      chipsWrap.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
-      btn.classList.add('active');
-      activeCat = btn.dataset.cat;
+      setActiveChip(btn.dataset.cat);
       render();
+    });
+
+    sortToggleBtn.addEventListener('click', () => {
+      sortOrder = sortOrder === 'newest' ? 'oldest' : 'newest';
+      sortToggleBtn.textContent = sortOrder === 'newest' ? 'പുതിയത് ആദ്യം ↓' : 'പഴയത് ആദ്യം ↑';
+      render();
+    });
+
+    container.addEventListener('click', async (e) => {
+      const shareBtn = e.target.closest('.share-link-btn');
+      if (!shareBtn) return;
+      const id = shareBtn.dataset.shareId;
+      if (!id) return;
+      const shareUrl = `${CANONICAL_BASE}#${id}`;
+      const ok = await copyText(shareUrl);
+      shareBtn.textContent = ok ? 'ലിങ്ക് കോപ്പി ചെയ്തു ✓' : shareUrl;
+      if (ok) shareBtn.classList.add('copied');
+      setTimeout(() => {
+        shareBtn.textContent = '🔗 ലിങ്ക് കോപ്പി ചെയ്യുക';
+        shareBtn.classList.remove('copied');
+      }, 2200);
+    });
+
+    window.addEventListener('hashchange', openHashTarget);
+
+    window.addEventListener('scroll', () => {
+      backToTopBtn.classList.toggle('visible', window.scrollY > 420);
+    }, { passive: true });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
 
     const copyBtn = document.getElementById('copyEmailBtn');
     copyBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText('truthneru@gmail.com');
-        copyBtn.textContent = 'കോപ്പി ചെയ്തു ✓';
-        setTimeout(() => { copyBtn.textContent = 'truthneru@gmail.com കോപ്പി ചെയ്യുക'; }, 2200);
-      } catch {
-        copyBtn.textContent = 'truthneru@gmail.com';
-      }
+      const ok = await copyText('truthneru@gmail.com');
+      copyBtn.textContent = ok ? 'കോപ്പി ചെയ്തു ✓' : 'truthneru@gmail.com';
+      setTimeout(() => { copyBtn.textContent = 'truthneru@gmail.com കോപ്പി ചെയ്യുക'; }, 2200);
     });
 
     init();

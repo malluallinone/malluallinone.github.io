@@ -3,8 +3,12 @@
     "id": "#021",
     "title": "2026: കേരളത്തിന്റെ ഒരു വർഷം | നേട്ടങ്ങളും കോട്ടങ്ങളും — സമ്പൂർണ്ണ അവലോകനം",
     "date": "ഡിസംബർ 31, 2026",
+    "date_iso": "2026-12-31",
     "duration": "27:37",
     "category": "investigation",
+    "categories": [
+      "investigation"
+    ],
     "category_label": "അവലോകനം & അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=P2raBR2PYGo",
     "keywords": "#021 021 2026 കേരളത്തിന്റെ ഒരു വർഷം Vizhinjam NH-66 Budget White Paper Technopark Tourism PLFS NRI Rubber Coconut IMD Wayanad Nipah SSLC Cyber Fraud Asian Games Messi Election Keralam Sabarimala Operation Toofan",
@@ -153,8 +157,13 @@
     "id": "#020",
     "title": "ഒരൊറ്റ വേര് — സയൻസിലൂടെ നമ്മുടെ ചരിത്രം | DNA & ഇന്ത്യൻ ഉത്ഭവം",
     "date": "ഡിസംബർ 30, 2026",
+    "date_iso": "2026-12-30",
     "duration": "08:30",
     "category": "science",
+    "categories": [
+      "science",
+      "history"
+    ],
     "category_label": "ശാസ്ത്രം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=db981GyhKtg",
     "keywords": "#020 020 DNA ഇന്ത്യൻ ഉത്ഭവം ഒരൊറ്റ വേര് Rakhigarhi Cell Science",
@@ -193,8 +202,12 @@
     "id": "#019",
     "title": "കാണാത്ത കൈക്കൂലിയുടെ കാണാകണക്കുകൾ | കേരളം: ഔദ്യോഗിക രേഖകളും നമ്മുടെ അവകാശങ്ങളും",
     "date": "ഡിസംബർ 29, 2026",
+    "date_iso": "2026-12-29",
     "duration": "09:57",
     "category": "investigation",
+    "categories": [
+      "investigation"
+    ],
     "category_label": "അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=CQKxD0xGaOQ",
     "keywords": "#019 019 കാണാത്ത കൈക്കൂലി വിജിലൻസ് CAG NCRB K-SMART RTI 1064",
@@ -247,7 +260,7 @@
             "url": "https://rti.sic.kerala.gov.in/"
           },
           {
-            "label": "സിറ്റിസൺ കോൾ സെന്റർ (24 മണിക്കൂർ)",
+            "label": "സിറ്റിസൺ കോൾ സെന്റർ നമ്പറുകൾ (24x7 — CEE Kerala പേജ്)",
             "url": "https://cee.kerala.gov.in/cee/contact.php?url=co"
           }
         ]
@@ -261,8 +274,12 @@
     "id": "#018",
     "title": "ആഴക്കടലിന്റെ നിഗൂഢ രഹസ്യം! മരിയാന ട്രെഞ്ച്, ജലത്തിന്റെ ഉത്ഭവം & കുടിവെള്ള സത്യം",
     "date": "ഡിസംബർ 28, 2026",
+    "date_iso": "2026-12-28",
     "duration": "19:23",
     "category": "science",
+    "categories": [
+      "science"
+    ],
     "category_label": "ശാസ്ത്രം",
     "youtube": "https://www.youtube.com/watch?v=fvFLT0QL6JY",
     "keywords": "#018 018 ആഴക്കടൽ മരിയാന ട്രെഞ്ച് ജലം Dark Oxygen NOAA WHO UNICEF Seabed 2030",
@@ -333,8 +350,12 @@
     "id": "#017",
     "title": "കേരളത്തിൽ നിന്ന് പ്രപഞ്ചത്തിന്റെ അതിരുകളിലേക്ക് | Earth to Universe",
     "date": "ഡിസംബർ 27, 2026",
+    "date_iso": "2026-12-27",
     "duration": "24:54",
     "category": "science",
+    "categories": [
+      "science"
+    ],
     "category_label": "ശാസ്ത്രം",
     "youtube": "https://www.youtube.com/watch?v=7etU-Mw2Mao",
     "keywords": "#017 017 പ്രപഞ്ചം ഭൂമി NASA ISRO Voyager JWST MoM-z14 Gaia Earth to Universe",
@@ -499,14 +520,18 @@
     "id": "#016",
     "title": "ഹെഡിംഗും സത്യവും | പ്രമുഖ മലയാളം മാധ്യമങ്ങളിലെ തെറ്റിദ്ധരിപ്പിക്കുന്ന തലക്കെട്ടുകൾ (2026 Audit)",
     "date": "ഡിസംബർ 26, 2026",
+    "date_iso": "2026-12-26",
     "duration": "09:17",
     "category": "investigation",
+    "categories": [
+      "investigation"
+    ],
     "category_label": "അന്വേഷണം",
     "youtube": "https://www.youtube.com/watch?v=kTfXB9GE6WQ",
     "keywords": "#016 016 ഹെഡിംഗും സത്യവും മാധ്യമം വ്യാജ വാർത്ത Fact Check 2026 Audit",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "The Hindu (Dec 19, 2026) — Fake News & Media Credibility",
@@ -571,14 +596,18 @@
     "id": "#015",
     "title": "കേരളത്തിലെ ക്രിസ്ത്യാനികളുടെ ചരിത്രം: AD 52 മുതൽ 2026 വരെ | Christmas Special",
     "date": "ഡിസംബർ 25, 2026",
+    "date_iso": "2026-12-25",
     "duration": "12:58",
     "category": "history",
+    "categories": [
+      "history"
+    ],
     "category_label": "ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=yZM6Ws2jIwk",
     "keywords": "#015 015 ക്രിസ്ത്യാനികളുടെ ചരിത്രം Christmas Special AD 52 Tarisappalli Coonan Cross",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "Britannica — Thomas Christians",
@@ -627,8 +656,12 @@
     "id": "#014",
     "title": "ഡിജിറ്റൽ അറസ്റ്റ് വ്യാജം! കേരളത്തിൽ ₹818 കോടി നഷ്ടം, യഥാർത്ഥ കേസുകളും നിയമരക്ഷയും",
     "date": "ഡിസംബർ 24, 2026",
+    "date_iso": "2026-12-24",
     "duration": "31:34",
     "category": "law",
+    "categories": [
+      "law"
+    ],
     "category_label": "നിയമം & സുരക്ഷ",
     "youtube": "https://www.youtube.com/watch?v=Iuq6F3aut8E",
     "keywords": "#014 014 ഡിജിറ്റൽ അറസ്റ്റ് സൈബർ തട്ടിപ്പ് 818 കോടി 1930 cybercrime sancharsaathi RBI DPDP",
@@ -660,8 +693,12 @@
     "id": "#013",
     "title": "വ്യാജ ഫേസ് ക്രീമും മേക്കപ്പും: വൃക്ക തകരാർ! | 12,500 ppm മെർക്കുറി സത്യം",
     "date": "ഡിസംബർ 23, 2026",
+    "date_iso": "2026-12-23",
     "duration": "20:36",
     "category": "investigation",
+    "categories": [
+      "investigation"
+    ],
     "category_label": "ആരോഗ്യം & സുരക്ഷ",
     "youtube": "https://www.youtube.com/watch?v=or2zecHv5zg",
     "keywords": "#013 013 വ്യാജ ഫേസ് ക്രീം മേക്കപ്പ് മെർക്കുറി വൃക്ക തകരാർ Operation Soundarya Cosmetics Rules 2020 1915",
@@ -678,19 +715,40 @@
     "id": "#012",
     "title": "പ്രേതങ്ങൾ ശരിക്കും ഉണ്ടോ? | മുത്തശ്ശി കഥയും ശാസ്ത്രത്തെ ഞെട്ടിച്ച 3 സത്യങ്ങളും",
     "date": "ഡിസംബർ 22, 2026",
+    "date_iso": "2026-12-22",
     "duration": "22:32",
     "category": "science",
+    "categories": [
+      "science"
+    ],
     "category_label": "ശാസ്ത്രം",
     "youtube": "https://www.youtube.com/watch?v=qxnx4rN0tDg",
     "keywords": "#012 012 പ്രേതങ്ങൾ മുത്തശ്ശി കഥ Sleep Paralysis Infrasound Carbon Monoxide Pareidolia",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
+        "items": [
+          {
+            "label": "Face Pareidolia in the Brain (PLoS One, 2020 — PMC7774913)",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7774913/"
+          },
+          {
+            "label": "Blanke et al. (2014), Current Biology — Feeling of a Presence (DOI)",
+            "url": "https://doi.org/10.1016/j.cub.2014.09.049"
+          },
+          {
+            "label": "NCBI StatPearls — Sleep Paralysis (NBK562322)",
+            "url": "https://www.ncbi.nlm.nih.gov/books/NBK562322/"
+          }
+        ]
+      }
+    ],
     "references": [
       "The British Museum & Irving Finkel (2021), \"The First Ghosts\" — Babylonian Clay Tablet (c. 1500 BCE)",
-      "PMC7774913 (2020) & MEG Study (2009) — Face Pareidolia & Fusiform Face Area (165 ms)",
+      "MEG Study (2009) — Face Pareidolia & Fusiform Face Area (165 ms)",
       "Vic Tandy & Tony Lawrence (1998), JSPR Vol. 62, No. 851 — Infrasound ~19 Hz",
       "Dr. William H. Wilmer (1921), American Journal of Ophthalmology, 4(10):73–79 — CO Poisoning",
-      "Blanke et al. (2014), Current Biology (DOI: 10.1016/j.cub.2014.09.049) — Feeling of a Presence",
-      "Sharpless & Barber (2011), Sleep Medicine Reviews, 15(5) & NCBI StatPearls (NBK562322)"
+      "Sharpless & Barber (2011), Sleep Medicine Reviews, 15(5)"
     ],
     "helpline_label": "",
     "helpline": ""
@@ -699,12 +757,26 @@
     "id": "#011",
     "title": "അന്ധവിശ്വാസം: സത്യവും തട്ടിപ്പും നിയമവും | കേരളത്തിൽ നടക്കുന്നത് എന്ത്?",
     "date": "ഡിസംബർ 21, 2026",
+    "date_iso": "2026-12-21",
     "duration": "16:39",
     "category": "law",
+    "categories": [
+      "law"
+    ],
     "category_label": "നിയമം & ശാസ്ത്രം",
     "youtube": "https://www.youtube.com/watch?v=U6Y-JZOlC-o",
     "keywords": "#011 011 അന്ധവിശ്വാസം നിയമം Drugs Magic Remedies 51A(h) പാമ്പുകടി NCRB",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
+        "items": [
+          {
+            "label": "Cognitive Processing (2021) — Superstition & Placebo Effect (DOI)",
+            "url": "https://doi.org/10.1007/s10339-021-01025-6"
+          }
+        ]
+      }
+    ],
     "references": [
       "Constitution of India — Article 51A(h) (42nd Amendment, 1976)",
       "Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954 (Act 21 of 1954)",
@@ -712,8 +784,7 @@
       "Kerala High Court Affidavit (The Hindu, Aug 5, 2025) & Interim Directive (Jan 2026)",
       "NCRB Data (2014–2016), cited in IJCRT 2025",
       "Suraweera et al. (2020), Million Death Study / eLife & WHO India — Snakebite mortality",
-      "NCRA / TIFR (Yogesh Wadadekar) & NASA Science Solar Eclipse Eye Safety Guidelines",
-      "Cognitive Processing (2021) — DOI: 10.1007/s10339-021-01025-6 (Placebo & Superstition)"
+      "NCRA / TIFR (Yogesh Wadadekar) & NASA Science Solar Eclipse Eye Safety Guidelines"
     ],
     "helpline_label": "ഹെൽപ്പ്‌ലൈനുകൾ",
     "helpline": "എമർജൻസി: 112 • സൈബർ തട്ടിപ്പ്: 1930"
@@ -722,14 +793,19 @@
     "id": "#010",
     "title": "ഖുർആനും ഇസ്‌ലാമിക ശാസ്ത്രവും vs ആധുനിക ശാസ്ത്രം | സുവർണ്ണകാല സത്യങ്ങൾ | Part 4",
     "date": "ഡിസംബർ 20, 2026",
+    "date_iso": "2026-12-20",
     "duration": "13:25",
     "category": "science",
+    "categories": [
+      "science",
+      "history"
+    ],
     "category_label": "ശാസ്ത്രം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=4fKLQ6YeiCQ",
     "keywords": "#010 010 ഖുർആൻ ഇസ്‌ലാമിക ശാസ്ത്രം സുവർണ്ണകാലം Part 4 Optics Ibn Sina",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "Planck Collaboration (2020) — CMB / Cosmological Parameters (arXiv)",
@@ -744,7 +820,7 @@
             "url": "https://en.wikipedia.org/wiki/Book_of_Optics"
           },
           {
-            "label": "NCBI / PMC Reference Article",
+            "label": "Al-Zahrawi Surgical Instruments & Techniques (Med Pharm Rep / PMC13186314)",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13186314/"
           }
         ]
@@ -760,14 +836,19 @@
     "id": "#009",
     "title": "ബൈബിളും ക്രിസ്തുമതവും vs ആധുനിക ശാസ്ത്രം | ഗലീലിയോ മുതൽ ബിഗ് ബാംഗ് വരെ | Part 3",
     "date": "ഡിസംബർ 19, 2026",
+    "date_iso": "2026-12-19",
     "duration": "13:16",
     "category": "science",
+    "categories": [
+      "science",
+      "history"
+    ],
     "category_label": "ശാസ്ത്രം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=Y6zXG-CKznM",
     "keywords": "#009 009 ബൈബിൾ ക്രിസ്തുമതം ഗലീലിയോ ബിഗ് ബാംഗ് Part 3 Lemaitre Vatican Mendel",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "Genesis 1 (ESV, BibleGateway)",
@@ -808,14 +889,19 @@
     "id": "#008",
     "title": "വേദങ്ങളും ഭഗവദ്ഗീതയും vs ആധുനിക ശാസ്ത്രം | സത്യവും മിത്തും തെളിവുകളോടെ | Part 2",
     "date": "ഡിസംബർ 18, 2026",
+    "date_iso": "2026-12-18",
     "duration": "15:18",
     "category": "science",
+    "categories": [
+      "science",
+      "history"
+    ],
     "category_label": "ശാസ്ത്രം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=xkYUylFyFjw",
     "keywords": "#008 008 വേദങ്ങൾ ഭഗവദ്ഗീത ശാസ്ത്രം Part 2 Aryabhata Rigveda",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "Bhagavad Gita — Chapter 2, Verse 20",
@@ -830,19 +916,23 @@
             "url": "https://en.wikipedia.org/wiki/Aryabhata"
           },
           {
-            "label": "NCBI / PMC Study (PMC11527508)",
+            "label": "Sushruta: The Father of Surgery & Ancient Medical Innovations (Cureus / PMC11527508)",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11527508/"
           },
           {
             "label": "Planck Collaboration (2020, arXiv)",
             "url": "https://arxiv.org/abs/1807.06209"
+          },
+          {
+            "label": "Sushruta: The Father of Indian Surgical History (PRS Global Open, 2024 — DOI)",
+            "url": "https://doi.org/10.1097/GOX.0000000000005715"
           }
         ]
       }
     ],
     "references": [
       "Rigveda 10.129, Katha Upanishad, Brihadaranyaka Upanishad",
-      "DOI: 10.1097/GOX.0000000000005715, Acta Ophthalmol 2014"
+      "Acta Ophthalmol (2014)"
     ],
     "helpline_label": "",
     "helpline": ""
@@ -851,14 +941,29 @@
     "id": "#007",
     "title": "മതവും ശാസ്ത്രവും: ശത്രുക്കളോ മിത്രങ്ങളോ? | Religion vs Science Part 1",
     "date": "ഡിസംബർ 17, 2026",
+    "date_iso": "2026-12-17",
     "duration": "13:22",
     "category": "science",
+    "categories": [
+      "science",
+      "history"
+    ],
     "category_label": "ശാസ്ത്രം & ചരിത്രം",
     "youtube": "https://www.youtube.com/watch?v=CMw5lQFEFr4",
     "keywords": "#007 007 മതവും ശാസ്ത്രവും Religion vs Science Part 1 Big Bang Darwin",
-    "link_groups": [],
+    "link_groups": [
+      {
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
+        "items": [
+          {
+            "label": "Planck Collaboration (2020) — CMB / Cosmological Parameters (arXiv)",
+            "url": "https://arxiv.org/abs/1807.06209"
+          }
+        ]
+      }
+    ],
     "references": [
-      "Lemaître (1927), Hubble (1929), Penzias & Wilson (1965), Planck (2020) arXiv:1807.06209",
+      "Lemaître (1927), Hubble (1929), Penzias & Wilson (1965)",
       "Darwin (1859), Parnia et al. (2014)",
       "Rigveda 10.129, Genesis 1:1, Quran 21:30 & 51:47"
     ],
@@ -869,8 +974,12 @@
     "id": "#006",
     "title": "കള്ളക്കേസിൽ കുടുങ്ങിയ പുരുഷന്മാർ അറിഞ്ഞിരിക്കേണ്ട നിയമങ്ങൾ! | Men's Legal Rights",
     "date": "ഡിസംബർ 17, 2026",
+    "date_iso": "2026-12-17",
     "duration": "10:27",
     "category": "law",
+    "categories": [
+      "law"
+    ],
     "category_label": "നിയമം",
     "youtube": "https://www.youtube.com/watch?v=NyUICiZGWPI",
     "keywords": "#006 006 പുരുഷന്മാരുടെ നിയമങ്ങൾ കള്ളക്കേസ് Arnesh Kumar BNS BNSS Men Legal Rights 15100 1930",
@@ -888,8 +997,12 @@
     "id": "#005",
     "title": "കേരളത്തിലെ 80% സ്ത്രീകൾക്കും അറിയാത്ത നിയമങ്ങൾ! | സ്ത്രീകളുടെ അവകാശങ്ങൾ",
     "date": "ഡിസംബർ 16, 2026",
+    "date_iso": "2026-12-16",
     "duration": "14:53",
     "category": "law",
+    "categories": [
+      "law"
+    ],
     "category_label": "നിയമം",
     "youtube": "https://www.youtube.com/watch?v=WPEpmSx_Or0",
     "keywords": "#005 005 സ്ത്രീകളുടെ അവകാശങ്ങൾ PWDVA Maya Gopinathan BNS BNSS Women Legal Rights 181 15100",
@@ -907,14 +1020,18 @@
     "id": "#004",
     "title": "വീടും കാറും ലോണെടുക്കും മുമ്പ് ഇത് കാണുക! | Home & Car Loan Traps (2026)",
     "date": "ഡിസംബർ 16, 2026",
+    "date_iso": "2026-12-16",
     "duration": "07:23",
     "category": "finance",
+    "categories": [
+      "finance"
+    ],
     "category_label": "സാമ്പത്തികം",
     "youtube": "https://www.youtube.com/watch?v=XBZUkKH4qD8",
     "keywords": "#004 004 ലോൺ വീട് കാർ RBI KFS Pre-payment RERA Home Car Loan",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "Kerala RERA ഔദ്യോഗിക പോർട്ടൽ",
@@ -935,8 +1052,12 @@
     "id": "#003",
     "title": "₹1 ലക്ഷം സ്വർണ്ണം വാങ്ങുമ്പോൾ അപ്പോൾത്തന്നെ ₹18,110 നഷ്ടമോ? | Gold Loan, Digital Gold & ETF",
     "date": "ഡിസംബർ 15, 2026",
+    "date_iso": "2026-12-15",
     "duration": "06:39",
     "category": "finance",
+    "categories": [
+      "finance"
+    ],
     "category_label": "സാമ്പത്തികം",
     "youtube": "https://www.youtube.com/watch?v=h6N1dHjKwLM",
     "keywords": "#003 003 സ്വർണ്ണം Gold Loan Digital Gold ETF IBJA World Gold Council SEBI RBI",
@@ -953,14 +1074,18 @@
     "id": "#002",
     "title": "20 വർഷം ഗൾഫിൽ പണിയെടുത്തിട്ടും പ്രവാസിക്ക് ഒന്നുമില്ലാത്തത് എന്തുകൊണ്ട്? | The Pravasi Reality -2026",
     "date": "ഡിസംബർ 13, 2026",
+    "date_iso": "2026-12-13",
     "duration": "13:09",
     "category": "finance",
+    "categories": [
+      "finance"
+    ],
     "category_label": "സാമ്പത്തികം & പ്രവാസി",
     "youtube": "https://www.youtube.com/watch?v=hJviJe8TOWY",
     "keywords": "#002 002 പ്രവാസി ഗൾഫ് NORKA KMS Pravasi Reality",
     "link_groups": [
       {
-        "label": "",
+        "label": "നേരിട്ടുള്ള ഔദ്യോഗിക ലിങ്കുകൾ",
         "items": [
           {
             "label": "IIMAD — Kerala Migration Survey 2023 Report (PDF)",
@@ -980,7 +1105,7 @@
           },
           {
             "label": "The Wire — NORKA Care Insurance",
-            "url": "https://m.thewire.in/article/rights/norka-care-kerala-migrant-workers-insurance"
+            "url": "https://thewire.in/article/rights/norka-care-kerala-migrant-workers-insurance"
           }
         ]
       }
@@ -993,8 +1118,12 @@
     "id": "#001",
     "title": "ഒരു ആശുപത്രി ബില്ലിൽ കുടുംബം കടക്കെണിയിലാകും! നമ്മൾ അറിയാത്ത മെഡിക്കൽ കൊള്ളയും നിയമങ്ങളും",
     "date": "ഡിസംബർ 11, 2026",
+    "date_iso": "2026-12-11",
     "duration": "16:08",
     "category": "finance",
+    "categories": [
+      "finance"
+    ],
     "category_label": "ആരോഗ്യം & സാമ്പത്തികം",
     "youtube": "https://www.youtube.com/watch?v=9rLcVwSRIzU",
     "keywords": "#001 001 ആശുപത്രി ബില്ല് മെഡിക്കൽ കൊള്ള ഇൻഷുറൻസ് IRDAI NPPA Jan Aushadhi MEDISEP",
