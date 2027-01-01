@@ -431,6 +431,18 @@
       font-weight: 600;
     }
 
+    .v-series {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 7px;
+      background: var(--blue-soft);
+      border: 1px solid var(--blue-border);
+      color: #bfdbfe;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
     .v-title {
       font-size: 15px;
       font-weight: 700;
@@ -870,6 +882,13 @@
     let allVideos = [];
     let activeCat = 'all';
     let sortOrder = 'newest'; // 'newest' | 'oldest'
+    let nextPublishTimer = null;
+
+    function isPublished(v) {
+      if (!v || !v.publish_at) return true;
+      const ts = Date.parse(v.publish_at);
+      return !Number.isNaN(ts) && Date.now() >= ts;
+    }
 
     function esc(str) {
       return String(str ?? '')
@@ -958,7 +977,7 @@
       const linkText = (v.link_groups || [])
         .map(g => `${g.label || ''} ${(g.items || []).map(i => `${i.label || ''} ${i.url || ''}`).join(' ')}`)
         .join(' ');
-      const hay = `${v.id || ''} ${cleanId} ${numId} ${v.title || ''} ${v.date || ''} ${v.date_iso || ''} ${v.category_label || ''} ${v.keywords || ''} ${linkText} ${(v.references || []).join(' ')} ${v.helpline || ''}`.toLowerCase();
+      const hay = `${v.id || ''} ${cleanId} ${numId} ${v.series || ''} ${v.title || ''} ${v.date || ''} ${v.date_iso || ''} ${v.category_label || ''} ${v.keywords || ''} ${linkText} ${(v.references || []).join(' ')} ${v.helpline || ''}`.toLowerCase();
       return terms.every(term => hay.includes(term));
     }
 
@@ -1012,6 +1031,10 @@
         ? `<div class="helpline-box"><strong>${esc(v.helpline_label || 'ഹെൽപ്പ്‌ലൈൻ')}:</strong> ${formatHelpline(v.helpline)}</div>`
         : '';
 
+      const seriesBadge = v.series && String(v.series).trim()
+        ? `<span class="v-series">${esc(v.series)}</span>`
+        : '';
+
       return `
         <details class="video-card" id="v-${esc(cleanId)}"${openByDefault ? ' open' : ''}>
           <summary>
@@ -1019,6 +1042,7 @@
               <div class="v-badges">
                 <span class="v-num">${esc(v.id)}</span>
                 <span class="v-cat">${esc(v.category_label || '')}</span>
+                ${seriesBadge}
               </div>
               <span class="v-title">${esc(v.title)}</span>
               <span class="v-meta">${esc(metaParts.join(' • '))}</span>
@@ -1110,7 +1134,25 @@
       try {
         const res = await fetch('videos.json', { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        allVideos = await res.json();
+        const rawVideos = await res.json();
+        const list = Array.isArray(rawVideos) ? rawVideos : [];
+        allVideos = list.filter(isPublished);
+
+        if (nextPublishTimer) {
+          clearTimeout(nextPublishTimer);
+          nextPublishTimer = null;
+        }
+        const now = Date.now();
+        const upcoming = list
+          .map(v => (v && v.publish_at ? Date.parse(v.publish_at) : NaN))
+          .filter(ts => !Number.isNaN(ts) && ts > now)
+          .sort((a, b) => a - b);
+        if (upcoming.length) {
+          const delay = upcoming[0] - now;
+          if (delay <= 86400000) {
+            nextPublishTimer = setTimeout(init, delay + 250);
+          }
+        }
 
         const totalLinks = allVideos.reduce((s, v) => s + countVideoSources(v).links, 0);
         const totalRefs = allVideos.reduce((s, v) => s + countVideoSources(v).refs, 0);
