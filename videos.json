@@ -1,5 +1,84 @@
 [
   {
+    "id": "#036",
+    "title": "മനുഷ്യനും റോബോട്ടും / AI-യും — പരിണാമത്തിന്റെ പുതിയ ഘട്ടമോ?",
+    "date": "ജനുവരി 8, 2027",
+    "date_iso": "2027-01-08",
+    "publish_at": "2027-01-08T17:00:00+03:00",
+    "duration": "07:17",
+    "category": "science",
+    "categories": [
+      "science"
+    ],
+    "category_label": "ശാസ്ത്രം",
+    "youtube": "",
+    "description": "ജൈവ പരിണാമത്തിന്റെ കോടിക്കണക്കിന് വർഷങ്ങളും ആധുനിക AI-യുടെ ആദ്യ ഘട്ടവും തമ്മിലുള്ള സംഭാഷണം — ശാസ്ത്ര തെളിവുകൾ, തുറന്ന തർക്കങ്ങൾ, വ്യക്തിപരമായ ചോദ്യങ്ങൾ എന്നിവ വേർതിരിച്ച് അവതരിപ്പിക്കുന്നു.",
+    "keywords": "#036 036 മനുഷ്യനും റോബോട്ടും AI പരിണാമം Evolution NASA Astrobiology JPL CNEOS Smithsonian Homo sapiens NIST Brain 20W PNAS 2025 IEA Energy 415 TWh 945 TWh Axelrod Hamilton Alan Turing 1950 Mind Functionalism Consciousness David Chalmers Hard Problem Butlin Bengio arXiv ജൈവ പരിണാമത്തിന്റെ കോടിക്കണക്കിന് വർഷങ്ങളും ആധുനിക AI-യുടെ ആദ്യ ഘട്ടവും തമ്മിലുള്ള സംഭാഷണം",
+    "link_groups": [
+      {
+        "label": "ജൈവ പരിണാമം, മനുഷ്യ മസ്തിഷ്കം & ഊർജ്ജ പഠനങ്ങൾ",
+        "items": [
+          {
+            "label": "NASA Astrobiology — Oldest evidence for early life on Earth (~3.77 billion years)",
+            "url": "https://astrobiology.nasa.gov/news/oldest-evidence-for-early-life-on-earth-dated-to-at-least-377-billion-years/"
+          },
+          {
+            "label": "NASA/JPL CNEOS — Life on Earth",
+            "url": "https://cneos.jpl.nasa.gov/about/life_on_earth.html"
+          },
+          {
+            "label": "Smithsonian Human Origins — Homo sapiens arose at least 300,000 years ago (Nature 2017)",
+            "url": "https://humanorigins.si.edu/research/whats-hot-human-origins/our-species-arose-least-300000-years-ago"
+          },
+          {
+            "label": "NIST — Brain-Inspired Computing (~20W human brain)",
+            "url": "https://www.nist.gov/blogs/taking-measure/brain-inspired-computing-can-help-us-create-faster-more-energy-efficient"
+          },
+          {
+            "label": "PNAS (2025) — Brain energy efficiency & neuromorphic computing",
+            "url": "https://www.pnas.org/doi/10.1073/pnas.2528654122"
+          },
+          {
+            "label": "IEA (2025) — Energy and AI (415 TWh in 2024 to ~945 TWh by 2030)",
+            "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai"
+          },
+          {
+            "label": "Axelrod & Hamilton (1981, Science / PubMed) — The Evolution of Cooperation",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/7466396/"
+          }
+        ]
+      },
+      {
+        "label": "AI, ബോധം (Consciousness) & തത്ത്വചിന്താ പഠനങ്ങൾ",
+        "items": [
+          {
+            "label": "Alan Turing (1950, Mind / Oxford Academic) — Computing Machinery and Intelligence",
+            "url": "https://academic.oup.com/mind/article/LIX/236/433/986238"
+          },
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Functionalism",
+            "url": "https://plato.stanford.edu/entries/functionalism/"
+          },
+          {
+            "label": "Stanford Encyclopedia of Philosophy — Consciousness",
+            "url": "https://plato.stanford.edu/entries/consciousness/"
+          },
+          {
+            "label": "David Chalmers (1995, JCS PDF) — Facing Up to the Problem of Consciousness",
+            "url": "https://consc.net/papers/facing.pdf"
+          },
+          {
+            "label": "Butlin, Bengio, Chalmers et al. (2023, arXiv:2308.08708) — Consciousness in Artificial Intelligence",
+            "url": "https://arxiv.org/abs/2308.08708"
+          }
+        ]
+      }
+    ],
+    "references": [],
+    "helpline_label": "",
+    "helpline": ""
+  },
+  {
     "id": "#035",
     "title": "പാർട്ടിയോ? രാജ്യമോ? രാജ്യം മാറേണ്ടതുണ്ടോ? | 100% ഔദ്യോഗിക രേഖകളിലൂടെയുള്ള വിശകലനം | MALLU ALL IN ONE",
     "date": "ജനുവരി 7, 2027",
